@@ -1,10 +1,10 @@
 """Check every built page against the site's security rules.
 
-Usage: python3 tools/security_check.py [--site _site]
+Usage: python3 tools/security_check/security_check.py [--site _site]   (the folder is relative to blog/)
 
 Fails (exit 1) when a page:
 - does not start its <head> with <meta charset>, then the Content-Security-Policy and the referrer
-  policy built by tools/security_policy.py (a <meta> policy covers only what comes after it);
+  policy built by tools/common/security_policy.py (a <meta> policy covers only what comes after it);
 - carries a policy that differs from that one, or a policy that breaks the rules itself
   ('unsafe-inline', 'unsafe-eval', data:, wildcards, http: sources, or a missing required directive);
 - has a <style> element, a style="" attribute, an inline event handler (onclick= and the like),
@@ -23,9 +23,10 @@ import sys
 
 import yaml
 
-from security_policy import GOATCOUNTER_SCRIPT, POLICIES, security_policies
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 
 from locations import ROOT
+from security_policy import GOATCOUNTER_SCRIPT, POLICIES, security_policies
 
 REQUIRED = {
     "default-src": ["'none'"],

@@ -9,9 +9,6 @@ permissions:
 concurrency:
   group: site-${{ github.ref }}
   cancel-in-progress: true
-defaults:
-  run:
-    working-directory: blog
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,28 +21,28 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: blog/requirements*.txt
-      - run: pip install -r requirements.txt
-      - run: pip install --require-hashes -r requirements-dev.txt
+          cache-dependency-path: tools/**/requirements*.txt
+      - run: pip install -r tools/build/requirements.txt -r tools/check_links/requirements.txt -r tools/privacy_check/requirements.txt -r tools/security_check/requirements.txt
+      - run: pip install --require-hashes -r tools/requirements-dev.txt
       - name: Ruff
-        run: ruff check . && ruff format --check .
+        run: ruff check tools && ruff format --check tools
       - name: Check labels, posts and missing translations
-        run: python3 tools/build.py --check
+        run: python3 tools/build/build.py --check
       - name: Check for personal information the owner has not approved
-        run: python3 tools/privacy_check.py
+        run: python3 tools/privacy_check/privacy_check.py
       - name: Check that translations keep protected terms and placeholders
-        run: python3 tools/translate.py --check
+        run: python3 tools/translate/translate.py --check
       - name: Build
-        run: python3 tools/build.py
+        run: python3 tools/build/build.py
       - name: Check links between the site's own pages
-        run: python3 tools/check_links.py
+        run: python3 tools/check_links/check_links.py
       - name: Check every page against the security rules
-        run: python3 tools/security_check.py
+        run: python3 tools/security_check/security_check.py
       - name: Build the pull request preview
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
         run: |
-          python3 tools/build.py --preview --out=_preview
-          python3 tools/security_check.py --site _preview
+          python3 tools/build/build.py --preview --out=blog/_preview
+          python3 tools/security_check/security_check.py --site _preview
       - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
         uses: actions/upload-artifact@v7
         with:

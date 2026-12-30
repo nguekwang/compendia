@@ -36,16 +36,14 @@ jobs:
     uses: nguekwang/research-aide/.github/workflows/pages-with-previews.yml@main
     with:
       build: |
-        cd blog
-        pip install -r requirements.txt
-        python3 tools/build.py --check
-        python3 tools/privacy_check.py
-        python3 tools/build.py
-        python3 tools/check_links.py
-        python3 tools/security_check.py
+        pip install -r tools/build/requirements.txt -r tools/check_links/requirements.txt -r tools/privacy_check/requirements.txt -r tools/security_check/requirements.txt
+        python3 tools/build/build.py --check
+        python3 tools/privacy_check/privacy_check.py
+        python3 tools/build/build.py
+        python3 tools/check_links/check_links.py
+        python3 tools/security_check/security_check.py
       site-dir: blog/_site
       preview-workflow: site.yml
       links: |
         English|en/blog/
-        Japanese|ja/blog/
         Language chooser|

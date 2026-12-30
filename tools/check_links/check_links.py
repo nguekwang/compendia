@@ -8,7 +8,7 @@ root-relative links outside that path count as other sites. Links to other sites
 here; the weekly workflow .github/workflows/links.yml checks those with lychee. Also checks that every
 <loc> and alternate in sitemap.xml exists.
 
-Usage: python3 tools/check_links.py [SITE_DIR]
+Usage: python3 tools/check_links/check_links.py [SITE_DIR]
 """
 
 import html.parser
@@ -18,6 +18,8 @@ import sys
 import urllib.parse
 
 import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 
 from locations import ROOT
 

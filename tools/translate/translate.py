@@ -4,7 +4,7 @@
 The source is data/i18n/en.yaml. A "unit" is one text value, or one whole list (such as
 a list of labels), at a path in en.yaml. Settings: data/translation.yaml.
 
-  python3 tools/translate.py --base REF
+  python3 tools/translate/translate.py --base REF
       Translate every unit whose English differs from en.yaml at git REF, and every unit that is
       missing from a language, into each machine-translated language (mt_notice is not empty).
       Units that did not change are left exactly as they are. Writes data/i18n/<code>.yaml.
@@ -16,12 +16,12 @@ a list of labels), at a path in en.yaml. Settings: data/translation.yaml.
       translations whose English post is gone. A post that fails is left out and
       reported; the next run tries it again, and build.py --check fails until it exists.
       Uses the Claude Agent SDK; in CI it signs in with CLAUDE_CODE_OAUTH_TOKEN.
-  python3 tools/translate.py --base REF --dry-run
+  python3 tools/translate/translate.py --base REF --dry-run
       Only list what would be translated.
-  python3 tools/translate.py --check
+  python3 tools/translate/translate.py --check
       Fail when a machine-translated language drops a protected term or {placeholder} that its
       English text contains (run on every pull request).
-  python3 tools/translate.py --base REF --stale
+  python3 tools/translate/translate.py --base REF --stale
       Warn (never fail) about languages whose text did not change although the English did,
       including the owner-written languages, which are updated by hand.
 """
@@ -36,6 +36,8 @@ import subprocess
 import sys
 
 import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build"))
 
 from build import (
     BLOG,

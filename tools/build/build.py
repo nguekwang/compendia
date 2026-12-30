@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for the blog.
+"""Static site generator for the blog. Paths below are in blog/.
 
   data/site.yaml               settings, names, language order
   data/i18n/<code>.yaml        labels of the blog pages in one language
@@ -11,10 +11,10 @@
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
-  python3 tools/build.py            check the data, then build the blog into _site/
-  python3 tools/build.py --check    check the data only
-  python3 tools/build.py --preview --out=DIR
-                                    build a pull request preview into DIR: every page gets
+  python3 tools/build/build.py            check the data, then build the blog into blog/_site/
+  python3 tools/build/build.py --check    check the data only
+  python3 tools/build/build.py --preview --out=DIR
+                                    build a pull request preview into DIR (relative to the current folder): every page gets
                                     <meta name="robots" content="noindex"> so search engines skip it
 
 The check fails when a language file differs in structure from data/i18n/en.yaml.
@@ -36,10 +36,11 @@ from babel.dates import format_skeleton
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
-from security_policy import GOATCOUNTER_SCRIPT, security_policies
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 
 from locations import ROOT
 from markdown_html import render as render_markdown
+from security_policy import GOATCOUNTER_SCRIPT, security_policies
 
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "_site")
@@ -53,8 +54,8 @@ A_TAG = re.compile(r"<a\b([^>]*)>", re.IGNORECASE)
 HREF = re.compile(r"""\bhref\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
 # Set by main() from site.url; links under it stay in the same tab.
 SITE_URL = None
-# Paths (under ROOT) whose changes count as an update for the "last updated" footer.
-SITE_PATHS = ["data", "posts", "templates", "static", "tools"]
+# Paths (relative to ROOT) whose changes count as an update for the "last updated" footer.
+SITE_PATHS = ["data", "posts", "templates", "static", "../tools"]
 # The list of posts is at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
 BLOG = os.path.join(ROOT, "posts")

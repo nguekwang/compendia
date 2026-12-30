@@ -1,7 +1,7 @@
-# Machine translation of the labels and posts (tools/translate.py, .github/workflows/translate.yml).
+# Machine translation of the labels and posts (tools/translate/translate.py). It is off: see own_post_languages.
 #
-# English (data/i18n/en.yaml, REFERENCE in tools/build.py) is the source text (the owner's choice,
-# 2026-11-05). When a pull request changes English text, CI asks Claude to translate only the
+# English (data/i18n/en.yaml, REFERENCE in tools/build/build.py) is the source text (the owner's choice,
+# 2026-11-05). When it is on and a pull request changes English text, CI asks Claude to translate only the
 # changed parts into every machine-translated language and adds the result to the same pull request.
 # Languages whose mt_notice is empty are written by the owner and are never machine-translated;
 # CI only warns that they may need the same change.
@@ -12,8 +12,10 @@ effort: high
 
 # Languages every English post in posts/en/ without `translate: all` (the owner's notes) is
 # machine-translated into, as posts/<code>/<folder>/<slug>.md (the owner's choice).
-own_post_languages:
-  - ja
+# Empty: translation is off (the owner's choice, 2026-12-30), and the blog is in English only.
+# To turn it on, list the languages here and restore .github/workflows/translate.yml from git
+# (its paths are from before the scripts moved to tools/<name>/, so update them).
+own_post_languages: []
 
 # Keys that each language writes for itself and that are never translated from English.
 # A new one of these needs a hand-written value in every language (build.py --check fails until then).
@@ -24,7 +26,7 @@ own_keys:
 
 # Terms kept exactly as written in English in every machine-translated language.
 # {placeholders} are protected automatically.
-# `python3 tools/translate.py --check` fails when a translation drops one.
+# `python3 tools/translate/translate.py --check` fails when a translation drops one.
 protected_terms:
   - GitHub
   - CEFR
