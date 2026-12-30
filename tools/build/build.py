@@ -3,11 +3,11 @@
 
   data/site.yaml               settings, names, language order
   data/i18n/<code>.yaml        labels of the blog pages in one language
-  posts/[<folder>/...]<slug>.md
+  articles/[<folder>/...]<slug>.md
                                English Markdown posts; the first `# ` heading is the title.
-  posts/<code>/[<folder>/...]<slug>.md
+  articles/<code>/[<folder>/...]<slug>.md
                                posts in another language. A file with `translated_from: en` is the
-                               machine translation of posts/[<folder>/...]<slug>.md. Folders only sort the
+                               machine translation of articles/[<folder>/...]<slug>.md. Folders only sort the
                                files: they are not part of a post's address.
 HTML structure lives in templates/. This script only joins the two.
 
@@ -56,10 +56,10 @@ HREF = re.compile(r"""\bhref\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
 # Set by main() from site.url; links under it stay in the same tab.
 SITE_URL = None
 # Paths (relative to ROOT) whose changes count as an update for the "last updated" footer.
-SITE_PATHS = ["data", "posts", "templates", "static", "../tools"]
+SITE_PATHS = ["data", "articles", "templates", "static", "../tools"]
 # The list of posts is at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
-BLOG = os.path.join(ROOT, "posts")
+BLOG = os.path.join(ROOT, "articles")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 # Notes for people and AI assistants that may sit next to the posts; they are not posts.
 NOT_POSTS = {"AGENTS.md", "CLAUDE.md", "README.md"}
@@ -220,7 +220,7 @@ def read_post(path):
 
 
 def posts_dir(code):
-    """Folder of one language's posts: posts/ itself for English, posts/<code>/ for the others."""
+    """Folder of one language's posts: articles/ itself for English, articles/<code>/ for the others."""
     return BLOG if code == REFERENCE else os.path.join(BLOG, code)
 
 
@@ -317,7 +317,7 @@ def load_posts(codes):
     Each post is shown in the language of its source and in each language it is translated into
     (translation_languages()); every one of those translations must exist. A post's date is the
     date its source was first committed. Each translation sits in the same folder as its source.
-    A source without a title or without text is a draft: it stays in posts/ and is not published.
+    A source without a title or without text is a draft: it stays in articles/ and is not published.
     """
     sources, translations, errors = read_blog(codes)
     for code in own_post_languages():
@@ -362,7 +362,7 @@ def load_posts(codes):
             t_where = where_post(target, t_folder, slug)
             if t_folder != folder:
                 errors.append(
-                    f"{t_where}: is in the folder of its source, posts/{target}/{folder}/"
+                    f"{t_where}: is in the folder of its source, articles/{target}/{folder}/"
                 )
             if t_meta != {TRANSLATED_FROM: REFERENCE}:
                 errors.append(f"{t_where}: front matter holds exactly translated_from: {REFERENCE}")
@@ -430,7 +430,7 @@ def main():
     if "--check" in sys.argv[1:]:
         return
     if not posts:
-        raise SystemExit("nothing to build: posts/ has no posts")
+        raise SystemExit("nothing to build: articles/ has no posts")
     for code, t in texts.items():
         t["dir"] = text_dir(code)
 

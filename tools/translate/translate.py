@@ -8,10 +8,10 @@ a list of labels), at a path in en.yaml. Settings: data/translation.yaml.
       Translate every unit whose English differs from en.yaml at git REF, and every unit that is
       missing from a language, into each machine-translated language (mt_notice is not empty).
       Units that did not change are left exactly as they are. Writes data/i18n/<code>.yaml.
-      Also translates every English blog post (posts/<folder>/<slug>.md) that changed since REF,
+      Also translates every English blog post (articles/<folder>/<slug>.md) that changed since REF,
       or that a language lacks, into the languages build.translation_languages() names (every
       other language for a post with `translate: all`, the owner-written ones included; the
-      languages of own_post_languages for the owner's notes), as posts/<code>/<folder>/<slug>.md,
+      languages of own_post_languages for the owner's notes), as articles/<code>/<folder>/<slug>.md,
       moves translations into the folder of their English post when it moved, and removes
       translations whose English post is gone. A post that fails is left out and
       reported; the next run tries it again, and build.py --check fails until it exists.
@@ -311,7 +311,7 @@ MARKDOWN_SHAPE = re.compile(r"^(#+ |[-*] |\d+\. |\||```)", re.MULTILINE)
 def post_sets(site):
     """[(slug, English file, (title, body), languages)] for each English post that is translated.
 
-    The English file is posts/<folder>/<slug>.md; each
+    The English file is articles/<folder>/<slug>.md; each
     translation goes into the folder of the same name (out_path()).
     """
     sources, _, _ = read_blog(site["languages"])

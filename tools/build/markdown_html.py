@@ -1,7 +1,7 @@
 """Markdown to HTML for blog posts, written for this site with the standard library only.
 
 It reads CommonMark (https://spec.commonmark.org/) and GitHub tables, the Markdown the posts in
-posts/ use, and writes plain HTML that static/style.css styles. What it leaves out on purpose:
+articles/ use, and writes plain HTML that static/style.css styles. What it leaves out on purpose:
 
 - Raw HTML in a post is shown as text, never passed through, so a post cannot bring an inline
   style or script (tools/security_check/security_check.py).
