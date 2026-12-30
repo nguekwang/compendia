@@ -10,8 +10,7 @@
 
 ## Native development
 
-iOSとAndroidそれぞれのネイティブ方式の技術スタックを紹介する。
-Development stack 
+Native development stack of iOS and Android
 
 ### iOS
 
@@ -19,32 +18,23 @@ Development stack
 * UI framework: SwiftUI(declarative, first-party), UIKit(imperative, mature)
 * Runtime: AOTコンパイルされたARM64バイナリ。JITのウォームアップは不要。全方式の中でコールドスタートが最も速い。
 * Constraints:
-- 配布にはApp Storeの審査が必要（Apple Developer Program）
-- App Store審査ガイドライン2.5.2は、実行時にコードをダウンロードして実行することを禁止している（React Nativeのようなフレームワーク向けにJSの例外あり）
-- JVMはバンドルできないため、純粋なJavaはiOSでは実用的でない
 
 ### Android
 
 * Languages: Kotokin(current standard), Java(legacy)
 * UI framework: Jetpack Compose(declarative, first-party introduced in 2021), XML layout + View system(imperative, the most-widely used)
 * Runtime: DEX bytecode is executed on ART(Android Runtime), hyprid of AOT and JIT. コールドスタートはネイティブのiOSよりやや遅い。
-* Constraints:
-
-- Google Playストア経由で配布（またはAPKの直接サイドローディング）
-- バンドルするランタイムに対する制約がAppleに比べて少なく、Lua、Python、JVMも実用可能
 
 ## Cross-platform development
 
-
-
-**React Native**
+### React Native
 
 * Languages: JavaScript, TypeScript
 * Runtime: Hermes（アプリにバンドルされる軽量JSエンジン）
 
-**UIレンダリング**：JSをネイティブウィジェットに橋渡しする（WebViewではない）。iOSでは実際の`UIView`、Androidでは`View`が用いられる。
+* UIレンダリング: JSをネイティブウィジェットに橋渡しする（WebViewではない）。iOSでは実際の`UIView`、Androidでは`View`が用いられる。
 
-**アーキテクチャ**：
+* アーキテクチャ:
 
 - 旧アーキテクチャ：JS <-> Bridge（JSONシリアライズ） <-> ネイティブ。非同期であり、遅延が生じやすい
 - 新アーキテクチャ（JSI）：JS <-> JavaScript Interfaceを介したC++の直接呼び出し。同期的であり、ブリッジを使用しない
@@ -88,12 +78,13 @@ Development stack
 
 ---
 
-# 言語の柔軟性――実際に何が可能か
+# 言語の柔軟性
 
 制約となるのは言語そのものではなく、OSが受け付けるバイナリを生成できるかどうかである。
 
-- **iOS**はARM64のMach-Oバイナリを必要とする。これにコンパイルできる言語であれば、Rust、Go、C++、C#（NativeAOT経由）、Kotlin/NativeのいずれもiOS上で動作し得る。App Storeはさらに第二の制約を課しており、動的にダウンロードされ実行されるコードは禁止されている（JSの例外あり）。
-- **Android**はDEXバイトコードまたはARM64ネイティブバイナリを必要とする。JVMベースの言語（Scala、Groovy、Clojure）はネイティブにDEXへコンパイルされる。JVM以外の言語は、C/C++またはRustを介してNDKをターゲットにできる。
+* iOSはARM64のMach-Oバイナリを必要とする。
+  - これにコンパイルできる言語であれば、Rust、Go、C++、C#（NativeAOT経由）、Kotlin/NativeのいずれもiOS上で動作し得る。App Storeはさらに第二の制約を課しており、動的にダウンロードされ実行されるコードは禁止されている（JSの例外あり）。
+* AndroidはDEXバイトコードまたはARM64ネイティブバイナリを必要とする。JVMベースの言語（Scala、Groovy、Clojure）はネイティブにDEXへコンパイルされる。JVM以外の言語は、C/C++またはRustを介してNDKをターゲットにできる。
 
 > 実際には、「どの言語を使えるか」という問いには三つのフィルターによって答えが出る。すなわち、（1）適切なバイナリ形式にコンパイルできるか、（2）App Storeの審査を通過するか、（3）実用的なSDK／エコシステムが存在するか、である。
 

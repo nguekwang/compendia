@@ -469,7 +469,7 @@ dl.langs li {
 }
 
 /* Blog posts (data/blog/, templates/post.html.j2). A wide table or code block
-   scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build.py, and
+   scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build/build.py, and
    pre), never the whole page. Code keeps its own line breaks, so it scrolls instead of wrapping. */
 /* Headings inside a post sit below the post title (.page-h, the large size): levels 1 and 2 use
    the small heading size, 1 with a rule under it; levels 3 to 6 use the paragraph size, 3 in the

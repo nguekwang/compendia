@@ -4,7 +4,7 @@ It reads CommonMark (https://spec.commonmark.org/) and GitHub tables, the Markdo
 posts/ use, and writes plain HTML that static/style.css styles. What it leaves out on purpose:
 
 - Raw HTML in a post is shown as text, never passed through, so a post cannot bring an inline
-  style or script (tools/security_check.py).
+  style or script (tools/security_check/security_check.py).
 - Link reference definitions (`[a]: url`) are not read; no post uses them.
 - A table cell's alignment becomes a class (`align-left`, `align-center`, `align-right`), never a
   style attribute, and every table sits in a `.table-wrap` box that scrolls sideways on its own,

@@ -1,5 +1,5 @@
 # Settings of the blog (values that do not depend on the language).
-# Labels for each language live in data/i18n/<code>.yaml, posts in posts/<code>/.
+# Labels for each language live in data/i18n/<code>.yaml, English posts in posts/, others in posts/<code>/.
 
 url: https://nguekwang.github.io/compendia
 # The author's profile site: each blog page links back to {profile_url}/<lang>/.
