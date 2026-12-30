@@ -1,7 +1,4 @@
----
-title: Virtualization(Virtual Machine)
-genre: computers
----
+# Virtualization(Virtual Machine)
 
 # Goal
 

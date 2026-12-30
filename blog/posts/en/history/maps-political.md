@@ -1,7 +1,4 @@
----
-title: 政治地図
-genre: history
----
+# 政治地図
 
 ## アフリカの政治地図 (africaguide.com) (`africa.md`)
 

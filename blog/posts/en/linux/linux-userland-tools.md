@@ -1,7 +1,4 @@
----
-title: 'Linux userland tools: coreutils, util-linux, shadow'
-genre: linux
----
+# Linux userland tools: coreutils, util-linux, shadow
 
 ## coreutils
 

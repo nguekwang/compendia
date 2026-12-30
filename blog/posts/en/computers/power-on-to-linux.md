@@ -1,7 +1,5 @@
----
-title: Bootloder and Firmware
-genre: computers
----
+# Bootloder and Firmware
+
 # 電源を押してから、Linuxが立ち上がるまで
 
 ## ファームウェアの起動

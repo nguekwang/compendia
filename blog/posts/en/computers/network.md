@@ -1,7 +1,4 @@
----
-title: Network
-genre: computers
----
+# Network
 
 The network APIs let a script exchange data with a server without reloading the page. The axis is the direction and lifetime of the connection.
 

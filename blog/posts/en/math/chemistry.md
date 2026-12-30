@@ -1,7 +1,4 @@
----
-title: Chemistry
-genre: math
----
+# Chemistry
 
 ## 基礎と応用 (outline)
 

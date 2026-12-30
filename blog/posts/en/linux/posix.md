@@ -1,7 +1,4 @@
----
-title: posix
-genre: linux
----
+# posix
 
 ```sh
 ln -s # create symbolic

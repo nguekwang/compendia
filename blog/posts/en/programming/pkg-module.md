@@ -1,7 +1,4 @@
----
-title: pkg-module
-genre: programming
----
+# pkg-module
 
 関数/クラス単位
 

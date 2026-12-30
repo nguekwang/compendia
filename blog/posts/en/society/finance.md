@@ -1,7 +1,4 @@
----
-title: 'Finance: Management of money'
-genre: society
----
+# Finance: Management of money
 
 **キャッシュフロー**
 

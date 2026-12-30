@@ -1,7 +1,4 @@
----
-title: Fourier Analysis
-genre: math
----
+# Fourier Analysis
 
 複雑な関数・現象を扱いやすい三角関数を基準に考える、というもの。
 

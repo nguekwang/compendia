@@ -1,7 +1,4 @@
----
-title: HTML
-genre: web
----
+# HTML
 
 ### コードの全体像
 ```html:index.html

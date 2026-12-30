@@ -1,7 +1,4 @@
----
-title: package.json
-genre: dev-tools
----
+# package.json
 
 初期値についても知りたい。
 

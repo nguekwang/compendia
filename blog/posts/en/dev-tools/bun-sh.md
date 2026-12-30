@@ -1,7 +1,4 @@
----
-title: 金輪際npm, npxを使ってはいけない。bun, bunxを使おう
-genre: dev-tools
----
+# 金輪際npm, npxを使ってはいけない。bun, bunxを使おう
 
 ```yaml
 layout: '@layout/Layout.astro'

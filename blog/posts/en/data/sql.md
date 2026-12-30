@@ -1,7 +1,4 @@
----
-title: SQL
-genre: data
----
+# SQL
 
 # Goal
 

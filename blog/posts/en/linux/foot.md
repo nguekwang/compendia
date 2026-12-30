@@ -1,7 +1,4 @@
----
-title: terminal
-genre: linux
----
+# terminal
 
  FOOT.ini 設定ガイド（MECE・階層構造）
 

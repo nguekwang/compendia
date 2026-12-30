@@ -1,7 +1,4 @@
----
-title: 数値表現・論理設計・オートマトン
-genre: computers
----
+# 数値表現・論理設計・オートマトン
 
 ## IEEE 754 単精度のビット構成 (`math-image.md`)
 

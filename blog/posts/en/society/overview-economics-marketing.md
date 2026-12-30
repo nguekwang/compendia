@@ -1,7 +1,4 @@
----
-title: marketing
-genre: society
----
+# marketing
 
 > `overview.md` の分割: Economics (Marketing: CCCM と One-to-One、Relevancy、DMP、オンライン広告、AI 検索への商品表示)。索引は [overview.md](../anth-overview/)。
 

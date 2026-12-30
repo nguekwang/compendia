@@ -1,7 +1,4 @@
----
-title: Web frameworks
-genre: web
----
+# Web frameworks
 
 Notes on frameworks and meta-frameworks built on JavaScript. This knowledge base builds its own frontend in Vanilla.js, so these are recorded for reference rather than for use.
 

@@ -1,7 +1,4 @@
----
-title: zshリポジトリのトップレベル構造
-genre: linux
----
+# zshリポジトリのトップレベル構造
 
 対象: https://github.com/zsh-users/zsh
 基準コミット: `975572f5c32f15ef078a678d9ed05c4be4e64822` (2026-09-09 18:07:14 -0700, `--depth 1` clone)

@@ -1,7 +1,4 @@
----
-title: source-code-analysis
-genre: computers
----
+# source-code-analysis
 
 - ソースコードの解析
     

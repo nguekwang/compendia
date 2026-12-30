@@ -1,7 +1,4 @@
----
-title: Uralic, Turkic and Basque
-genre: languages
----
+# Uralic, Turkic and Basque
 
 ## basque
 

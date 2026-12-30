@@ -1,7 +1,4 @@
----
-title: international-politics-law
-genre: society
----
+# international-politics-law
 
 > `overview.md` の分割: 国際政治の基本枠組み、紛争、勢力均衡、Politics、Democracy Index、National Security、Jurisprudence。索引は [overview.md](../anth-overview/)。
 

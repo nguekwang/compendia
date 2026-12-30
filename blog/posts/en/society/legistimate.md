@@ -1,7 +1,4 @@
----
-title: Law and statistics
-genre: society
----
+# Law and statistics
 
 1. データ活用は法的にどのような危険を孕むのか
     1. 

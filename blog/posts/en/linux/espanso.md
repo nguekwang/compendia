@@ -1,7 +1,4 @@
----
-title: espanso
-genre: linux
----
+# espanso
 
 ## main
 

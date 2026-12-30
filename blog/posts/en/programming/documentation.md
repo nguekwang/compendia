@@ -1,7 +1,4 @@
----
-title: MDN JavaScript
-genre: programming
----
+# MDN JavaScript
 
 `https://developer.mozilla.org/en-US/`
 

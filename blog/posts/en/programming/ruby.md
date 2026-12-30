@@ -1,7 +1,4 @@
----
-title: Ruby
-genre: programming
----
+# Ruby
 
 ## ruby
 

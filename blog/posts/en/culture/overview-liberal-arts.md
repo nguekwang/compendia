@@ -1,7 +1,4 @@
----
-title: overview-liberal-arts
-genre: culture
----
+# overview-liberal-arts
 
 > `overview.md` の分割: [EXP]Liberal Arts: 地理・時間・芸術・歴史・宗教・都市、文学史 (スペイン文学史: 叙事詩から19世紀まで)。索引は [overview.md](../anth-overview/)。
 

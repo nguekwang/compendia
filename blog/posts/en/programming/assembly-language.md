@@ -1,7 +1,4 @@
----
-title: アセンブリ言語
-genre: programming
----
+# アセンブリ言語
 
 ## アセンブリ
 

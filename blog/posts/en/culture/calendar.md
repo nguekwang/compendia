@@ -1,7 +1,4 @@
----
-title: calendar
-genre: culture
----
+# calendar
 
 ## Solar Calendar
 

@@ -1,8 +1,3 @@
----
-title: Dopa Kie Method
-genre: tips
----
-
 # Dopa-Kie Method
 
 ## Goal

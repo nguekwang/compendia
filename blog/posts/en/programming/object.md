@@ -1,7 +1,4 @@
----
-title: Object[Collection]
-genre: programming
----
+# Object[Collection]
 
 Executable: No
 

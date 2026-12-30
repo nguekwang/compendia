@@ -1,7 +1,4 @@
----
-title: npm CLIの使用法（npm -l）
-genre: dev-tools
----
+# npm CLIの使用法（npm -l）
 
 ターミナルに表示されるすべてのnpmコマンド
 ```

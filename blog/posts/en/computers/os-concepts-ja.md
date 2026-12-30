@@ -1,7 +1,4 @@
----
-title: 広義のOS (Basic Software)
-genre: computers
----
+# 広義のOS (Basic Software)
 
 コンピュータを使えるようにするために必要な機能を提供する、さまざまなソフトウェアコンポーネントを含むものが広義のOS。
 

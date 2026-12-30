@@ -1,7 +1,4 @@
----
-title: 91-post-css
-genre: web
----
+# 91-post-css
 
 A tool for transforming CSS with JavaScript plugins, often used alongside other preprocessors
 

@@ -1,7 +1,4 @@
----
-title: Direct finance
-genre: society
----
+# Direct finance
 
 [総合ポータルシステム](https://www.wakaba.ouj.ac.jp/kyoumu/syllabus/PU02060200211/display.do?taglib.html.TOKEN=null)
 

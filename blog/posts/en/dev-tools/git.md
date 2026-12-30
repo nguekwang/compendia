@@ -1,7 +1,4 @@
----
-title: Git - the stupid content tracker -
-genre: dev-tools
----
+# Git - the stupid content tracker -
 
 DESCRIPTION
      Git is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level op‐

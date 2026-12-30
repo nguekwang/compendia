@@ -1,7 +1,4 @@
----
-title: 初期化
-genre: programming
----
+# 初期化
 
 ```jsx
 class MyClass {

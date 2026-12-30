@@ -1,7 +1,4 @@
----
-title: Latin and the Romance languages
-genre: languages
----
+# Latin and the Romance languages
 
 ## latin/introduction
 

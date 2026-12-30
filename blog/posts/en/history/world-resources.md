@@ -1,7 +1,4 @@
----
-title: World Resources — Production/Trade Study Checklist
-genre: history
----
+# World Resources — Production/Trade Study Checklist
 
 地理・資源産業の統計を国別に把握するための項目リスト（生産量・埋蔵量・貿易・輸入先など、各項目ごとに調べる観点のメモ）。
 

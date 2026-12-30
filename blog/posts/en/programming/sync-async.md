@@ -1,7 +1,4 @@
----
-title: Synchronous and Asynchronous processing
-genre: programming
----
+# Synchronous and Asynchronous processing
 
 # Thread
 

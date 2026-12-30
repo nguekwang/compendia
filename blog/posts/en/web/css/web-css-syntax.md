@@ -1,7 +1,4 @@
----
-title: Syntax
-genre: web
----
+# Syntax
 
 # Goal 
 

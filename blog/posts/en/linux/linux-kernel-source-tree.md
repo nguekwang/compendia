@@ -1,7 +1,4 @@
----
-title: 'Linux kernel: source tree'
-genre: linux
----
+# Linux kernel: source tree
 
 ## linux-kernel
 

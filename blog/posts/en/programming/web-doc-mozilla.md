@@ -1,7 +1,4 @@
----
-title: JavaScriptの詳細な全体像
-genre: programming
----
+# JavaScriptの詳細な全体像
 
 ```yaml
 emoji: "🌊"

@@ -1,7 +1,4 @@
----
-title: ui-ux
-genre: web
----
+# ui-ux
 
 ログイン/新規登録をGoogleアカウントなどから。ログアウト
 

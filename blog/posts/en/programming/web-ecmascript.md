@@ -1,7 +1,4 @@
----
-title: ECMAScript
-genre: programming
----
+# ECMAScript
 
 ECMAScriptは、JavaScript言語の標準化された中核部分である。
 いかなるホスト環境にも依存せず、構文、型システム及び組み込みオブジェクトを定義する。

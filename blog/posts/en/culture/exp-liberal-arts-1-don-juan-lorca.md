@@ -1,7 +1,4 @@
----
-title: don-juan-lorca
-genre: culture
----
+# don-juan-lorca
 
 > `exp-liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 1/3: イギリスの地図、ドン・ジュアン、コラル劇場、ロルカ (書影・公演チラシ)。索引は [exp-liberal-arts.md](../exp-liberal-arts/)。
 

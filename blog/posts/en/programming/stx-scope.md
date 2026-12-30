@@ -1,7 +1,4 @@
----
-title: stx-scope
-genre: programming
----
+# stx-scope
 
 プログラミングのファイルは、さらに行(Line)という最小単位に分割できる。
 

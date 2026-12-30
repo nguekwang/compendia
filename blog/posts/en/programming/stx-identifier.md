@@ -1,7 +1,4 @@
----
-title: Orthographic rules -JS
-genre: programming
----
+# Orthographic rules -JS
 
 ### Case and width
 

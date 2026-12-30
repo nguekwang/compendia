@@ -1,7 +1,4 @@
----
-title: '統計: 記述統計・推測統計・確率'
-genre: math
----
+# 統計: 記述統計・推測統計・確率
 
 ## `descriptive-statistics.md`
 

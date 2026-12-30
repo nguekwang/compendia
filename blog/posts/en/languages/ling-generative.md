@@ -1,7 +1,4 @@
----
-title: Generative grammar
-genre: languages
----
+# Generative grammar
 
 ## Phrase structure and Derivation
 

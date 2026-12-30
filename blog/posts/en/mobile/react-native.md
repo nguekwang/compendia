@@ -1,7 +1,4 @@
----
-title: React Native
-genre: development
----
+# React Native
 
 ## React Nativeアプリ――ビルドおよびデプロイガイド
 

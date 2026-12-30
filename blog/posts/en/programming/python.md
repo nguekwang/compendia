@@ -1,7 +1,4 @@
----
-title: Python
-genre: programming
----
+# Python
 
 ## django
 

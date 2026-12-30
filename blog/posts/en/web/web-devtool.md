@@ -1,7 +1,4 @@
----
-title: Dev Tool
-genre: web
----
+# Dev Tool
 
 # Goal
 

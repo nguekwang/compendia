@@ -1,7 +1,4 @@
----
-title: omarchyから取り入れたもの
-genre: linux
----
+# omarchyから取り入れたもの
 
 対象: https://github.com/basecamp/omarchy (基準コミット `93e8cd5`, 2026-09-24)。構造は `omarchy-repo-structure.md` を参照。
 

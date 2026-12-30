@@ -1,7 +1,4 @@
----
-title: Processor
-genre: computers
----
+# Processor
 
 ## pc
 

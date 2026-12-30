@@ -1,7 +1,4 @@
----
-title: グラデーション
-genre: web
----
+# グラデーション
 
 ## 直線のグラデーション
 ![linear-gradient の図](../../../blog-images/web-21-gradation/linear-gradient.png)

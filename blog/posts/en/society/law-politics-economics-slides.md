@@ -1,7 +1,4 @@
----
-title: 法・政治・経済
-genre: society
----
+# 法・政治・経済
 
 ## 法の体系 (`image.md`)
 

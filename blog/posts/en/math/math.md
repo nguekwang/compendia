@@ -1,7 +1,4 @@
----
-title: Basic Arithmetic, Digital Mathematics
-genre: math
----
+# Basic Arithmetic, Digital Mathematics
 
 ## The base
 The following page describes representations from unary to base-109. However, in the world of computer science, bases of $2^{n} (n \in \mathbb{Z})$ are used.

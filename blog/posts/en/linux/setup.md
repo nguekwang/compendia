@@ -1,7 +1,4 @@
----
-title: setup
-genre: linux
----
+# setup
 
 パソコンにLinuxを入れて人生を変えよう
 # Linux Ricing

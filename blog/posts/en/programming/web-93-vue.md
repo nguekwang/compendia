@@ -1,7 +1,4 @@
----
-title: vue
-genre: programming
----
+# vue
 
 ### 1
 

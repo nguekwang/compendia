@@ -1,7 +1,4 @@
----
-title: Writing systems
-genre: languages
----
+# Writing systems
 
 ## arabic/index
 

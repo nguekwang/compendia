@@ -1,7 +1,4 @@
----
-title: アメリカ大陸の言語
-genre: languages
----
+# アメリカ大陸の言語
 
 ## mexican-languages/main
 

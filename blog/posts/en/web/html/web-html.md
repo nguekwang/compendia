@@ -1,7 +1,4 @@
----
-title: CLAUDE
-genre: web
----
+# CLAUDE
 
 ```html
 <div class="div1">This is div1</div>

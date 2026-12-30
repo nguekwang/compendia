@@ -1,7 +1,4 @@
----
-title: Calculus
-genre: math
----
+# Calculus
 
 ## Limit
 > 離散は級数、連続は関数。

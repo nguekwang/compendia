@@ -1,7 +1,4 @@
----
-title: GNU Make
-genre: dev-tools
----
+# GNU Make
 
 ## 概要
 

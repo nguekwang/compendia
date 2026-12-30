@@ -1,7 +1,4 @@
----
-title: GA4 spec
-genre: data
----
+# GA4 spec
 
 GA4の仕様(指標・ディメンション・計測・制限など)を、出典つきで書く。
 

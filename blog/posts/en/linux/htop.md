@@ -1,7 +1,4 @@
----
-title: htoprc
-genre: linux
----
+# htoprc
 
 # `htoprc` ファイルの構造
 

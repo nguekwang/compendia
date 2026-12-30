@@ -1,7 +1,4 @@
----
-title: data-fmt
-genre: data
----
+# data-fmt
 
 ## dt
 

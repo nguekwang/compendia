@@ -1,7 +1,4 @@
----
-title: TypeScript
-genre: programming
----
+# TypeScript
 
 [型構文を備えたJavaScript。](https://www.typescriptlang.org/)
 

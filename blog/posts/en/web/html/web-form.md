@@ -1,7 +1,4 @@
----
-title: フォームをコンパクトにまとめる
-genre: web
----
+# フォームをコンパクトにまとめる
 
 ```text
 ┌─ Choose your favorite monster ─┐

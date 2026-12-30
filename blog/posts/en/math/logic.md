@@ -1,8 +1,3 @@
----
-title: Logic
-genre: math
----
-
 **3 aspects of logic**
 
 論証の正しさについての学

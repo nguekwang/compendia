@@ -1,7 +1,4 @@
----
-title: Nations
-genre: history
----
+# Nations
 
 国・地域ごとのメモ (Notion からの書き出し)。2026-11-30 に約 350 KB の 1 ファイルを内容の区切りで 11 に分け、同じ節が 2 回出ていたもの (Italy, Germany, Hungary, Malaysia, Ottoman Empire, Kazakhstan など) は 1 つにまとめた。
 

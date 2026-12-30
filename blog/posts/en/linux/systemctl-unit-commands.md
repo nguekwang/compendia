@@ -1,7 +1,4 @@
----
-title: systemctl：ユニットコマンド
-genre: linux
----
+# systemctl：ユニットコマンド
 
 systemctl の COMMAND 一覧の 1. Unit Commands(Introspection and Modification)。全体は [systemd.md](../systemctl-unit-commands/) を参照。
 

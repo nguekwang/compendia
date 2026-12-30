@@ -1,7 +1,4 @@
----
-title: Logical Circuit
-genre: computers
----
+# Logical Circuit
 
 ## lc
 

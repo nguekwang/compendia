@@ -1,7 +1,4 @@
----
-title: 画像
-genre: web
----
+# 画像
 
 ```html:index.html
 <img />

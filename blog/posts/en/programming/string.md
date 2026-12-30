@@ -1,7 +1,4 @@
----
-title: string
-genre: programming
----
+# string
 
 ```yaml
 layout: '@layout/Layout.astro'

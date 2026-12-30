@@ -1,7 +1,4 @@
----
-title: Amazon Web Services（AWS）
-genre: computers
----
+# Amazon Web Services（AWS）
 
 # 目次
 
