@@ -1,7 +1,7 @@
 """The security policies every page carries, built in one place.
 
 templates/security.html.j2 writes them into each page right after <meta charset>, and
-tools/security_check.py checks every built page against them. Rules: web-security.md in the
+tools/security_check/security_check.py checks every built page against them. Rules: web-security.md in the
 research-aide repository.
 
 No upgrade-insecure-requests: no source allows http:, so it adds nothing, and WebKit applies it to

@@ -4,11 +4,11 @@
 The source is data/i18n/en.yaml. A "unit" is one text value, or one whole list (such as
 a list of labels), at a path in en.yaml. Settings: data/translation.yaml.
 
-  python3 tools/translate.py --base REF
+  python3 tools/translate/translate.py --base REF
       Translate every unit whose English differs from en.yaml at git REF, and every unit that is
       missing from a language, into each machine-translated language (mt_notice is not empty).
       Units that did not change are left exactly as they are. Writes data/i18n/<code>.yaml.
-      Also translates every English blog post (posts/en/<folder>/<slug>.md) that changed since REF,
+      Also translates every English blog post (posts/<folder>/<slug>.md) that changed since REF,
       or that a language lacks, into the languages build.translation_languages() names (every
       other language for a post with `translate: all`, the owner-written ones included; the
       languages of own_post_languages for the owner's notes), as posts/<code>/<folder>/<slug>.md,
@@ -16,12 +16,12 @@ a list of labels), at a path in en.yaml. Settings: data/translation.yaml.
       translations whose English post is gone. A post that fails is left out and
       reported; the next run tries it again, and build.py --check fails until it exists.
       Uses the Claude Agent SDK; in CI it signs in with CLAUDE_CODE_OAUTH_TOKEN.
-  python3 tools/translate.py --base REF --dry-run
+  python3 tools/translate/translate.py --base REF --dry-run
       Only list what would be translated.
-  python3 tools/translate.py --check
+  python3 tools/translate/translate.py --check
       Fail when a machine-translated language drops a protected term or {placeholder} that its
       English text contains (run on every pull request).
-  python3 tools/translate.py --base REF --stale
+  python3 tools/translate/translate.py --base REF --stale
       Warn (never fail) about languages whose text did not change although the English did,
       including the owner-written languages, which are updated by hand.
 """
@@ -37,8 +37,9 @@ import sys
 
 import yaml
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build"))
+
 from build import (
-    BLOG,
     DATA,
     REFERENCE,
     ROOT,
@@ -46,6 +47,7 @@ from build import (
     compare,
     parse_post,
     post_path,
+    posts_dir,
     read_blog,
     read_post,
     translation_languages,
@@ -309,7 +311,7 @@ MARKDOWN_SHAPE = re.compile(r"^(#+ |[-*] |\d+\. |\||```)", re.MULTILINE)
 def post_sets(site):
     """[(slug, English file, (title, body), languages)] for each English post that is translated.
 
-    The English file is posts/en/<folder>/<slug>.md; each
+    The English file is posts/<folder>/<slug>.md; each
     translation goes into the folder of the same name (out_path()).
     """
     sources, _, _ = read_blog(site["languages"])
@@ -349,7 +351,7 @@ def english_post_at(ref, path, moved):
 
 def out_path(source, code, slug):
     """The translation of the English post at source into code: the same folder and name."""
-    folder = os.path.relpath(os.path.dirname(source), os.path.join(BLOG, REFERENCE))
+    folder = os.path.relpath(os.path.dirname(source), posts_dir(REFERENCE))
     return post_path(code, folder.replace(os.sep, "/"), slug)
 
 

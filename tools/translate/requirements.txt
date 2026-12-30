@@ -1,0 +1,4 @@
+# Packages for tools/translate/translate.py.
+-r ../build/requirements.txt
+claude-agent-sdk==0.2.200
+ruamel.yaml==0.19.1

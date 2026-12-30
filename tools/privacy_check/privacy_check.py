@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Fail when the blog contains personal information the owner has not approved.
+"""Fail when the blog or its tools contain personal information the owner has not approved.
 
-Scans every file under blog/ tracked by git (text files only) for:
+Scans every file under blog/ and tools/ tracked by git (text files only) for:
   - email addresses not listed in data/privacy.yaml
   - phone numbers (Japanese and international formats)
   - Japanese postal codes and street addresses (〒, 123-4567, 丁目, 番地, 1-2-3)
@@ -15,7 +15,7 @@ data/privacy.yaml. Add an entry there only after the owner has approved publishi
 This is a safety net, not a proof: it cannot recognise every way of writing an address or a
 date, so the manual check before committing still applies.
 
-Usage: python3 tools/privacy_check.py
+Usage: python3 tools/privacy_check/privacy_check.py
 """
 
 import os
@@ -25,11 +25,13 @@ import sys
 
 import yaml
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
+
 from locations import ROOT
 
 ALLOW_FILE = "data/privacy.yaml"
 # This script holds example numbers in its own comments and patterns.
-SKIP = {"tools/privacy_check.py"}
+SKIP = {"../tools/privacy_check/privacy_check.py"}
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,})")
 PHONE = [
@@ -68,7 +70,7 @@ CJK_FULL_DATE = re.compile(r"\d{4}\s*[年년]\s*\d{1,2}\s*[月월]\s*\d{1,2}\s*[
 
 def tracked_files():
     out = subprocess.run(
-        ["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True
+        ["git", "ls-files", "-z", "--", ".", "../tools"], cwd=ROOT, capture_output=True, check=True
     ).stdout
     return [p for p in out.decode().split("\0") if p]
 

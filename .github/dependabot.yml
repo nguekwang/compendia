@@ -9,7 +9,13 @@ updates:
       actions:
         patterns: ["*"]
   - package-ecosystem: pip
-    directory: /blog
+    directories:
+      - /tools
+      - /tools/build
+      - /tools/check_links
+      - /tools/privacy_check
+      - /tools/security_check
+      - /tools/translate
     schedule:
       interval: weekly
     groups:

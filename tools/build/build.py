@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Static site generator for the blog.
+"""Static site generator for the blog. Paths below are in blog/.
 
   data/site.yaml               settings, names, language order
   data/i18n/<code>.yaml        labels of the blog pages in one language
+  posts/[<folder>/...]<slug>.md
+                               English Markdown posts; the first `# ` heading is the title.
   posts/<code>/[<folder>/...]<slug>.md
-                               Markdown posts; the first `# ` heading is the title. A file with
-                               `translated_from: en` is the machine translation of the English file at
-                               the same path. Folders only sort the files: they are not part of a
-                               post's address.
+                               posts in another language. A file with `translated_from: en` is the
+                               machine translation of posts/[<folder>/...]<slug>.md. Folders only sort the
+                               files: they are not part of a post's address.
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
-  python3 tools/build.py            check the data, then build the blog into _site/
-  python3 tools/build.py --check    check the data only
-  python3 tools/build.py --preview --out=DIR
-                                    build a pull request preview into DIR: every page gets
+  python3 tools/build/build.py            check the data, then build the blog into blog/_site/
+  python3 tools/build/build.py --check    check the data only
+  python3 tools/build/build.py --preview --out=DIR
+                                    build a pull request preview into DIR (relative to the current folder): every page gets
                                     <meta name="robots" content="noindex"> so search engines skip it
 
 The check fails when a language file differs in structure from data/i18n/en.yaml.
@@ -36,10 +37,11 @@ from babel.dates import format_skeleton
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from markupsafe import Markup
 
-from security_policy import GOATCOUNTER_SCRIPT, security_policies
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 
 from locations import ROOT
 from markdown_html import render as render_markdown
+from security_policy import GOATCOUNTER_SCRIPT, security_policies
 
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "_site")
@@ -53,8 +55,8 @@ A_TAG = re.compile(r"<a\b([^>]*)>", re.IGNORECASE)
 HREF = re.compile(r"""\bhref\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
 # Set by main() from site.url; links under it stay in the same tab.
 SITE_URL = None
-# Paths (under ROOT) whose changes count as an update for the "last updated" footer.
-SITE_PATHS = ["data", "posts", "templates", "static", "tools"]
+# Paths (relative to ROOT) whose changes count as an update for the "last updated" footer.
+SITE_PATHS = ["data", "posts", "templates", "static", "../tools"]
 # The list of posts is at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
 BLOG = os.path.join(ROOT, "posts")
@@ -217,21 +219,34 @@ def read_post(path):
         return parse_post(f.read())
 
 
+def posts_dir(code):
+    """Folder of one language's posts: posts/ itself for English, posts/<code>/ for the others."""
+    return BLOG if code == REFERENCE else os.path.join(BLOG, code)
+
+
 def post_path(code, folder, slug):
-    """posts/<code>/<folder>/<slug>.md; folder may be nested, or "." for none."""
-    return os.path.normpath(os.path.join(BLOG, code, folder, slug + ".md"))
+    """<folder>/<slug>.md in posts_dir(); folder may be nested, or "." for none."""
+    return os.path.normpath(os.path.join(posts_dir(code), folder, slug + ".md"))
 
 
 def where_post(code, folder, slug):
     return os.path.relpath(post_path(code, folder, slug), ROOT)
 
 
-def post_files(code):
-    """Return ([(folder, file name)], errors) of the posts of one language, subfolders included."""
+def post_files(code, codes):
+    """Return ([(folder, file name)], errors) of the posts of one language, subfolders included.
+
+    The folders of the other languages (codes) sit next to the English ones and are left out.
+    """
     files, errors = [], []
-    top = os.path.join(BLOG, code)
+    top = posts_dir(code)
+    other_languages = {posts_dir(c) for c in codes if c != code}
     for dirpath, dirs, names in os.walk(top):
-        dirs[:] = sorted(d for d in dirs if not d.startswith("."))
+        dirs[:] = sorted(
+            d
+            for d in dirs
+            if not d.startswith(".") and os.path.join(dirpath, d) not in other_languages
+        )
         folder = os.path.relpath(dirpath, top).replace(os.sep, "/")
         for d in dirs:
             if not POST_SLUG.fullmatch(d):
@@ -249,21 +264,16 @@ def post_files(code):
 
 
 def read_blog(codes):
-    """Return (sources, translations, errors) from every file posts/<code>/<folder>/<slug>.md.
+    """Return (sources, translations, errors) from every post file (post_path()).
 
-    A file without `translated_from` is a post's source, written in its language folder's language:
+    A file without `translated_from` is a post's source, written in the language of its posts_dir():
     sources is {slug: (code, folder, title, body, front matter)}. A file with it is the machine
     translation of the source with the same path: translations is {slug: {code: (folder, title, body, front matter)}}.
     A slug has one source, so a post's address never depends on the language or the folder.
     """
     sources, translations, errors = {}, {}, []
-    for code in sorted(os.listdir(BLOG)) if os.path.isdir(BLOG) else []:
-        if code.startswith("."):
-            continue
-        if code not in codes:
-            errors.append(f"posts/{code}/: not a language of the site")
-            continue
-        files, file_errors = post_files(code)
+    for code in sorted(codes):
+        files, file_errors = post_files(code, codes)
         errors += file_errors
         for folder, name in files:
             slug = os.path.splitext(name)[0]
@@ -271,8 +281,8 @@ def read_blog(codes):
             if TRANSLATED_FROM in meta:
                 if code in translations.get(slug, {}):
                     errors.append(
-                        f"{where_post(code, folder, slug)}: posts/{code}/"
-                        f"{translations[slug][code][0]}/{name} has the same name"
+                        f"{where_post(code, folder, slug)}:"
+                        f" {where_post(code, translations[slug][code][0], slug)} has the same name"
                     )
                     continue
                 translations.setdefault(slug, {})[code] = (folder, title, body, meta)
@@ -302,11 +312,12 @@ def translation_languages(codes, code, meta):
 
 
 def load_posts(codes):
-    """Return (posts, errors) from posts/<code>/<folder>/<slug>.md, newest first.
+    """Return (posts, errors) from every post file (post_path()), newest first.
 
     Each post is shown in the language of its source and in each language it is translated into
     (translation_languages()); every one of those translations must exist. A post's date is the
     date its source was first committed. Each translation sits in the same folder as its source.
+    A source without a title or without text is a draft: it stays in posts/ and is not published.
     """
     sources, translations, errors = read_blog(codes)
     for code in own_post_languages():
@@ -320,6 +331,9 @@ def load_posts(codes):
         sources.items(), key=lambda s: s[0] + ".md"
     ):
         where = where_post(code, folder, slug)
+        if not title or not body.strip():
+            print(f"draft, not published: {where} has no title or no text")
+            continue
         unknown = sorted(set(meta) - {TRANSLATE})
         if unknown:
             errors.append(f"{where}: front matter must not hold {', '.join(unknown)}")
