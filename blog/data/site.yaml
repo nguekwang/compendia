@@ -1,0 +1,23 @@
+# Settings of the blog (values that do not depend on the language).
+# Labels for each language live in data/i18n/<code>.yaml, posts in posts/<code>/.
+
+url: https://nguekwang.github.io/compendia
+# The author's profile site: each blog page links back to {profile_url}/<lang>/.
+profile_url: https://nguekwang.github.io
+# Source repository. The "last updated" footer links to {repo}/commit/<sha>.
+repo: https://github.com/nguekwang/compendia
+goatcounter: https://nguekwang.goatcounter.com/count
+copyright_from: 2023
+
+# Language order (as shown in the language menu). Each needs data/i18n/<code>.yaml.
+languages: [en, ja, es, fr, ru, zh-Hans, zh-Hant, ar, ko, vi, de, pt, it, nl, tr, id, th, hi, fa, pl, uk]
+
+# Digits used in dates and the copyright year for languages that do not write them with 0-9.
+digits:
+  fa: "۰۱۲۳۴۵۶۷۸۹"
+
+name:
+  latin: Yoshihiro (Yoshi) MATSUURA
+  latin_short: Yoshihiro MATSUURA
+  latin_title: MATSUURA Yoshihiro
+  ja: 松浦 義広

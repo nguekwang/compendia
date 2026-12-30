@@ -1,0 +1,571 @@
+/* Cross-browser: this stylesheet must look the same in Chromium (Chrome, Edge), Firefox and
+   WebKit (Safari, and every browser on iPhone and iPad), at phone and desktop width, in light
+   and dark mode. tools/browser_check.py checks every page in all three engines on each pull
+   request. Rules: .claude/rules/css-and-browsers.md. */
+:root {
+  /* Lets every engine draw its own parts (scroll bars, the menu's scroll area) in dark mode too. */
+  color-scheme: light dark;
+  /* The owner's palette: white, black, one grey (#666666) and the primary colour --accent; the
+     dark theme swaps white and black only (research-aide tools/design-rules.json, look-palette). */
+  --accent: #1f3a5f;
+  --text: #000000;
+  --sub: #666666;
+  --line: #666666;
+  --bg: #ffffff;
+  /* The one font stack (look-one-font). */
+  --font: 'Helvetica Neue', Arial, 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  /* The three font sizes, and the only ones (the owner's rule; .claude/rules/static.md): large
+     headings, small headings and paragraph text. 16px keeps iOS Safari from zooming into a field. */
+  --font-size-heading: 32px;
+  --font-size-subheading: 20px;
+  --font-size-paragraph: 16px;
+  /* The two line widths, and the only ones (the owner's rule; .claude/rules/static.md): every
+     border, and the keyboard focus outline. */
+  --border-width: 1px;
+  --focus-width: 2px;
+  /* Code background: the grey (--sub) mixed into the page background, so it is a light grey in
+     the light theme and a dark grey in the dark one. */
+  --code-bg: color-mix(in srgb, var(--sub) 15%, var(--bg));
+  /* Corner radius of code in a line and of code blocks. */
+  --code-radius: 6px;
+}
+/* Dark colours. They apply when the system is dark and the visitor has not picked light
+   with the theme toggle, or when the visitor picked dark (data-theme is set by theme.js).
+   The two blocks must hold the same values. */
+:root {
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --accent: #1f3a5f;
+    --text: #ffffff;
+    --sub: #666666;
+    --line: #666666;
+    --bg: #000000;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --accent: #1f3a5f;
+  --text: #ffffff;
+  --sub: #666666;
+  --line: #666666;
+  --bg: #000000;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.65;
+  font-size: var(--font-size-paragraph);
+  /* Break a long word or URL (e.g. a source link) instead of letting it widen the page on a phone. */
+  overflow-wrap: break-word;
+}
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
+nav {
+  display: flex;
+  justify-content: flex-end;
+  font-size: var(--font-size-paragraph);
+  margin-bottom: 28px;
+}
+nav a {
+  color: var(--sub);
+}
+h1 {
+  font-size: var(--font-size-heading);
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+.alt {
+  color: var(--sub);
+  margin: 6px 0 0;
+}
+h2 {
+  font-size: var(--font-size-subheading);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  border-bottom: var(--border-width) solid var(--line);
+  padding-bottom: 6px;
+  margin: 40px 0 14px;
+}
+p {
+  margin: 0 0 12px;
+}
+ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+li {
+  margin-bottom: 10px;
+}
+.meta {
+  color: var(--sub);
+  font-size: var(--font-size-paragraph);
+}
+dl.contact {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 16px;
+  margin: 0;
+}
+dl.contact dt {
+  color: var(--sub);
+  font-size: var(--font-size-paragraph);
+}
+dl.contact dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+a {
+  color: var(--accent);
+}
+/* The keyboard focus outline: the same width in every engine (--focus-width), in the text colour
+   so it shows in both themes. */
+:focus-visible {
+  outline: var(--focus-width) solid var(--text);
+}
+footer {
+  margin-top: 48px;
+  color: var(--sub);
+  font-size: var(--font-size-paragraph);
+}
+
+nav {
+  align-items: center;
+  gap: 8px;
+}
+/* Theme toggle: a round button next to the language menu. Its height stretches to the
+   menu pill, so the two always match (about 32px with text-box trim, 33px without); the
+   width is fixed. Hidden until theme.js runs, because it does nothing without JavaScript.
+   Shows a moon in light mode and a sun in dark mode. */
+.theme-toggle {
+  display: none;
+  flex: none;
+  align-self: stretch;
+  width: 32px;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: transparent;
+  color: var(--text);
+  border: var(--border-width) solid var(--line);
+  border-radius: 999px;
+}
+[data-theme-js] .theme-toggle {
+  display: inline-flex;
+}
+@media (hover: hover) {
+  .theme-toggle:hover {
+    background: var(--line);
+  }
+}
+.theme-toggle svg {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 0;
+}
+.theme-toggle .sun path {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.theme-toggle .sun,
+.theme-toggle[aria-pressed='true'] .moon {
+  display: none;
+}
+.theme-toggle[aria-pressed='true'] .sun {
+  display: block;
+}
+.langmenu {
+  position: relative;
+}
+.langmenu > summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: var(--font-size-paragraph);
+  color: var(--text);
+  border: var(--border-width) solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+}
+.langmenu > summary::-webkit-details-marker {
+  display: none;
+}
+.langmenu > summary::after {
+  content: ' \25BE';
+  color: var(--sub);
+}
+.langmenu .panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 10;
+  min-width: 240px;
+  background: var(--bg);
+  border: var(--border-width) solid var(--line);
+  border-radius: 10px;
+  padding: 6px;
+}
+.langmenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.langmenu li {
+  margin: 0;
+}
+.langmenu li a,
+.langmenu li span {
+  display: block;
+  padding: 7px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: var(--font-size-paragraph);
+  color: var(--text);
+}
+@media (hover: hover) {
+  .langmenu li a:hover {
+    background: var(--line);
+  }
+}
+.langmenu li span {
+  font-weight: 600;
+  color: var(--accent);
+}
+.langmenu .req {
+  display: block;
+  border-top: var(--border-width) solid var(--line);
+  margin-top: 6px;
+  padding: 9px 10px 5px;
+  font-size: var(--font-size-paragraph);
+  color: var(--sub);
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .langmenu .req:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+}
+/* dvh follows the visible height when the phone browser's toolbars show or hide (Safari on
+   iPhone); browsers without dvh use the vh line. */
+.langmenu .panel {
+  max-height: 70vh;
+  max-height: 70dvh;
+  overflow-y: auto;
+}
+[dir='rtl'] .langmenu .panel {
+  right: auto;
+  left: 0;
+}
+[dir='rtl'] ul {
+  padding-left: 0;
+  padding-right: 1.2em;
+}
+.mt {
+  font-size: var(--font-size-paragraph);
+  color: var(--sub);
+  border: var(--border-width) solid var(--line);
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin: 0 0 20px;
+}
+/* Pill buttons. Both kinds have the same 1px border, so they are the same height and the
+   row does not stretch the filled one (which used to push its text up). Where text-box is
+   supported, the line box is trimmed to the cap height and the baseline, so equal top and
+   bottom padding put the letters in the optical middle whatever the font's ascent and
+   descent; other browsers keep a plain line box with smaller padding. The same trim is
+   used for the other pills (language menu, keywords) at the end of this file. */
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border: var(--border-width) solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  text-decoration: none;
+  text-align: center;
+  font-size: var(--font-size-paragraph);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--accent);
+}
+.carousel {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+}
+.talk {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+  border: var(--border-width) solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.chooser {
+  list-style: none;
+  padding: 0;
+  columns: 2;
+  margin-top: 24px;
+}
+.chooser li {
+  margin-bottom: 8px;
+}
+.keywords {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.keywords li {
+  margin: 0;
+  padding: 4px 12px;
+  border: var(--border-width) solid var(--line);
+  border-radius: 999px;
+  font-size: var(--font-size-paragraph);
+}
+/* Keyword groups: a small gray label above each group's pills. */
+dl.kw-groups {
+  margin: 0;
+}
+dl.kw-groups dt {
+  color: var(--sub);
+  font-size: var(--font-size-paragraph);
+  margin: 0 0 6px;
+}
+dl.kw-groups dd {
+  margin: 0 0 14px;
+}
+dl.kw-groups dd:last-child {
+  margin-bottom: 0;
+}
+dl.kw-groups ul {
+  margin: 0;
+}
+
+/* Keep the en dash in "© 2023–" off the digit before it. In Arial (Windows) the dash
+   has almost no side bearing, so at footer size it touches the "3". The year and dash sit
+   in an LTR <bdi> so the dash stays after the year on right-to-left pages too. */
+.range-dash {
+  margin-left: 0.12em;
+}
+
+/* Small gray link under the background list to the institution-names page. */
+.note-link {
+  margin: 8px 0 0;
+  font-size: var(--font-size-paragraph);
+}
+.note-link a,
+.back a {
+  color: var(--sub);
+}
+.back {
+  font-size: var(--font-size-paragraph);
+  margin: 0 0 16px;
+}
+.page-h {
+  font-size: var(--font-size-heading);
+  margin: 0 0 16px;
+}
+.names {
+  margin-top: 20px;
+}
+.names li {
+  margin-bottom: 18px;
+}
+/* Optical centring for every pill (buttons, language menu, keywords). Where text-box is
+   supported, trim the line box to cap height and baseline and use equal top and bottom
+   padding sized to keep each pill about as tall as before. Without support the rules above
+   apply unchanged. */
+@supports (text-box: trim-both cap alphabetic) {
+  .btn,
+  .langmenu > summary,
+  .keywords li {
+    text-box: trim-both cap alphabetic;
+  }
+  .btn {
+    padding: 14px 18px;
+  }
+  .langmenu > summary,
+  .keywords li {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+
+/* Languages section: one row per group (first language, working languages, languages
+   under study). The group label sits beside its languages, like the contact list, and
+   the languages in a group run on one line and wrap. */
+dl.langs {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 20px;
+  margin: 0;
+}
+dl.langs dt {
+  color: var(--sub);
+  font-size: var(--font-size-paragraph);
+  padding-top: 1px;
+}
+dl.langs dd {
+  margin: 0;
+}
+dl.langs ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+}
+[dir='rtl'] dl.langs ul {
+  padding: 0;
+}
+dl.langs li {
+  margin: 0;
+}
+@media (max-width: 480px) {
+  dl.langs {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  dl.langs dd {
+    margin-bottom: 10px;
+  }
+}
+
+/* Blog posts (data/blog/, templates/post.html.j2). A wide table or code block
+   scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build.py, and
+   pre), never the whole page. Code keeps its own line breaks, so it scrolls instead of wrapping. */
+/* Headings inside a post sit below the post title (.page-h, the large size): levels 1 and 2 use
+   the small heading size, 1 with a rule under it; levels 3 to 6 use the paragraph size, 3 in the
+   accent colour and 4 to 6 in grey, so the levels stay apart with the three sizes only. */
+.post h1,
+.post h2,
+.post h3,
+.post h4,
+.post h5,
+.post h6 {
+  font-size: var(--font-size-subheading);
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text);
+  border: 0;
+  padding: 0;
+  margin: 32px 0 12px;
+}
+.post h1 {
+  border-bottom: var(--border-width) solid var(--line);
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+.post h3,
+.post h4,
+.post h5,
+.post h6 {
+  font-size: var(--font-size-paragraph);
+  margin: 24px 0 8px;
+}
+.post h3 {
+  color: var(--accent);
+}
+.post h4,
+.post h5,
+.post h6 {
+  color: var(--sub);
+}
+/* A quotation: a line in the accent colour on its start side, text in grey. */
+.post blockquote {
+  margin: 16px 0;
+  padding: 0 0 0 16px;
+  border-inline-start: var(--border-width) solid var(--accent);
+  color: var(--sub);
+}
+/* Code in a line (backticks) and code blocks (fences): no border, a light grey background mixed
+   from the grey and the page background (so it follows the theme without a new colour) and
+   rounded corners (--code-radius), in the browser's monospace font at the paragraph size. */
+.post code {
+  font-size: var(--font-size-paragraph);
+  background: var(--code-bg);
+  border-radius: var(--code-radius);
+  padding: 0 4px;
+  overflow-wrap: anywhere;
+}
+.post pre {
+  overflow-x: auto;
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: var(--code-bg);
+  border-radius: var(--code-radius);
+  line-height: 1.5;
+}
+/* An image wider than the column (e.g. a demo GIF) shrinks to fit instead of widening the page. */
+.post img {
+  max-width: 100%;
+  height: auto;
+}
+.post pre code {
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  overflow-wrap: normal;
+}
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+.post table {
+  border-collapse: collapse;
+  font-size: var(--font-size-paragraph);
+}
+.post th,
+.post td {
+  border: var(--border-width) solid var(--line);
+  padding: 6px 10px;
+  vertical-align: top;
+  text-align: start;
+}
+.post .align-left {
+  text-align: left;
+}
+.post .align-center {
+  text-align: center;
+}
+.post .align-right {
+  text-align: right;
+}

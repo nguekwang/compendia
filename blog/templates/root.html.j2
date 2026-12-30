@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+{% with policy = "plain" %}{% include "security.html.j2" %}{% endwith %}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ title }}">
+<meta name="author" content="{{ site.name.latin_short }}">
+{% include "robots.html.j2" -%}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ title }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ title }}">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:locale" content="{{ og_locale }}">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="{{ site.url }}/">
+{% for o in langs %}<link rel="alternate" hreflang="{{ o.code }}" href="{{ site.url }}/{{ o.code }}/{{ blog_slug }}/">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+{% with up = "" %}{% include "icons.html.j2" %}{% endwith %}
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{{ jsonld }}</script>
+<script src="redirect.js" data-path="{{ blog_slug }}/" data-langs="{{ langs | map(attribute='code') | join(' ') }}"></script>
+</head>
+<body>
+<main>
+  <h1>{{ site.name.latin }}</h1>
+  <p class="alt" lang="ja">{{ site.name.ja }}</p>
+  <ul class="chooser">{% for o in langs %}<li><a href="{{ o.code }}/{{ blog_slug }}/" lang="{{ o.code }}" hreflang="{{ o.code }}">{{ o.native }}</a></li>{% endfor %}</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# `.github/workflows/links.yml` reads this file and check if invalid URL is written on my contents
+max_retries = 3
+timeout = 30
+accept = ["200..=299", "429"]
+scheme = ["https", "http"]
+exclude = [
+  "^https://nguekwang\\.github\\.io",         # My blog site
+  "^https://nguekwang\\.goatcounter\\.com",   # PV analytic site
+  "^https://gc\\.zgo\\.at"                    # PV analytic endpoint
+]
