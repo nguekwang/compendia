@@ -308,6 +308,7 @@ def load_posts(codes):
     Each post is shown in the language of its source and in each language it is translated into
     (translation_languages()); every one of those translations must exist. A post's date is the
     date its source was first committed. Each translation sits in the same folder as its source.
+    A source with only a title is a draft: it stays in posts/ and is not published.
     """
     sources, translations, errors = read_blog(codes)
     for code in own_post_languages():
@@ -321,6 +322,9 @@ def load_posts(codes):
         sources.items(), key=lambda s: s[0] + ".md"
     ):
         where = where_post(code, folder, slug)
+        if title and not body.strip():
+            print(f"draft, not published: {where} has only a title")
+            continue
         unknown = sorted(set(meta) - {TRANSLATE})
         if unknown:
             errors.append(f"{where}: front matter must not hold {', '.join(unknown)}")
