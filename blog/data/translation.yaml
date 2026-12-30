@@ -10,7 +10,7 @@
 model: claude-opus-5-5
 effort: high
 
-# Languages every English post in posts/en/ without `translate: all` (the owner's notes) is
+# Languages every English post in posts/ without `translate: all` (the owner's notes) is
 # machine-translated into, as posts/<code>/<folder>/<slug>.md (the owner's choice).
 # Empty: translation is off (the owner's choice, 2026-12-30), and the blog is in English only.
 # To turn it on, list the languages here and restore .github/workflows/translate.yml from git
