@@ -3,7 +3,7 @@
 This directory holds Markdown transcriptions of the image files in `notes/images`.
 
 - Originally one transcript per source image. The file name is the source image's base name in kebab-case, per the `files-and-repository` skill.
-- On 2026-11-30 the transcripts were grouped by subject or source, one file per group. Each transcript keeps its original file name in its heading, as `## <title> (<original>.md)` in a subject file or `# <title> (<original>.md)` inside a book file, so it can still be found by its old file name. Files over 60 KB were split: `gengogaku-1-img.md` and `exp-liberal-arts.md` are now indexes of their parts. Passages that two transcripts of the same page or newspaper shared were kept once, with a one-line note where the other copy was.
+- On 2026-11-30 the transcripts were grouped by subject or source, one file per group. Each transcript keeps its original file name in its heading, as `## <title> (<original>.md)` in a subject file or `# <title> (<original>.md)` inside a book file, so it can still be found by its old file name. Files over 60 KB were split: `gengogaku-1-img.md` and `liberal-arts.md` are now indexes of their parts. Passages that two transcripts of the same page or newspaper shared were kept once, with a one-line note where the other copy was.
 - Each transcript opens with a title, then a `> Source:` line naming the source image, then the transcription.
 - Transcribe by the `image-pdf-transcription` skill: full content, no summary, notation normalized by the `prose-style` and `language-conventions` skills.
 - Write the transcription in the language of the source page. An image holding no text carries a one-line description instead.
@@ -16,10 +16,10 @@ This directory holds Markdown transcriptions of the image files in `notes/images
 - [computing-number-representation-automata.md](../computing-number-representation-automata/): 数値表現・論理設計・オートマトン (画像の書き起こし)
 - [disarmament-kurosawa.md](../disarmament-kurosawa/): 軍縮 (黒沢満「軍縮」、日本と国際法の100年 第10巻、画像の書き起こし)
 - `[english-vocabulary-lookups.md](english-vocabulary-lookups.md)`: 英語の語彙・辞書検索 (画像の書き起こし)
-- [exp-liberal-arts-1-don-juan-lorca.md](../exp-liberal-arts-1-don-juan-lorca/): イギリスと海外領土の地図
-- [exp-liberal-arts-2-lorca-cortazar-velazquez.md](../exp-liberal-arts-2-lorca-cortazar-velazquez/): 公演チラシ: 血の婚礼 Bodas de Sangre (京都府民ホール ALTI)
-- [exp-liberal-arts-3-buero-vallejo-garcia-marquez.md](../exp-liberal-arts-3-buero-vallejo-garcia-marquez/): 「ラス・メニーナス」の自画像部分 (絵画、文字なし)
-- [exp-liberal-arts.md](../exp-liberal-arts/): [EXP]Liberal Arts の画像の書き起こし (索引)
+- [liberal-arts-1-don-juan-lorca.md](../liberal-arts-1-don-juan-lorca/): イギリスと海外領土の地図
+- [liberal-arts-2-lorca-cortazar-velazquez.md](../liberal-arts-2-lorca-cortazar-velazquez/): 公演チラシ: 血の婚礼 Bodas de Sangre (京都府民ホール ALTI)
+- [liberal-arts-3-buero-vallejo-garcia-marquez.md](../liberal-arts-3-buero-vallejo-garcia-marquez/): 「ラス・メニーナス」の自画像部分 (絵画、文字なし)
+- [liberal-arts.md](../exp-liberal-arts/): [EXP]Liberal Arts の画像の書き起こし (索引)
 - `[french-and-latin-grammar.md](french-and-latin-grammar.md)`: フランス語とラテン語の文法 (画像の書き起こし)
 - `[gengogaku-1-01-contents-bopp-rask-humboldt.md](gengogaku-1-01-contents-bopp-rask-humboldt.md)`: 言語学I 目次 (p.xii)
 - `[gengogaku-1-02-schleicher-to-gillieron.md](gengogaku-1-02-schleicher-to-gillieron.md)`: 6. Schleicher (1861-62): 印欧諸語の系統樹説 (言語学I p.14)
