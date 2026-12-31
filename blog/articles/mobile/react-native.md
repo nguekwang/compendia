@@ -1,20 +1,19 @@
 # React Native
 
-## React Nativeアプリ――ビルドおよびデプロイガイド
-
-### 1. 開発環境の構築
+## 1. Stack
 
 * 1.1 Node.jsとnpmのインストール
 * 1.2 React Native CLIとExpo CLIのインストール
 
-**React Native CLI**：React Nativeプロジェクトの作成と管理のためのCLI。
+React Native CLI: React Nativeプロジェクトの作成と管理のためのCLI。
 
-ネイティブコードをより細かく制御する必要がある場合はReact Native CLIを使用する。
+* React Native CLI
+* ネイティブコードをより細かく制御する必要がある場合
 ```bash
 npm install -g react-native-cli
 ```
 
-**Expo CLI**：React Nativeアプリのビルド工程を簡素化するもう一つのツール。設定作業の多くを抽象化するため、導入が容易になる。
+Expo CLI: React Nativeアプリのビルド工程を簡素化するもう一つのツール。設定作業の多くを抽象化するため、導入が容易になる。
 より簡便なセットアップを望む場合、特にプロトタイピングを行う場合やネイティブコードの大幅なカスタマイズを必要としない場合
 ```bash
 npm install -g expo-cli

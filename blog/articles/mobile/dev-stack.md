@@ -1,4 +1,4 @@
-# モバイルアプリ開発――技術スタックの概要
+# Dev stack of mobile app
 
 # Goal
 
