@@ -270,7 +270,7 @@ yay -S ventoy-bin
 
 ## OSの種類
 
-OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../os-concepts-ja/) を参照。
+OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../computers/os-concepts-ja.md) を参照。
 
 ## Linuxコマンドドキュメント e4f4e2df3d0e4c54ab1ceaa06540dbfc
 
@@ -363,4 +363,4 @@ OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)
 - [未分類のドキュメント](https://docs.kernel.org/staging/index.html)
 - [翻訳](https://docs.kernel.org/translations/index.html)
 
-シェル、プロンプト、ファイル内容の読み方などは [posix.md](../posix/) を参照。
+シェル、プロンプト、ファイル内容の読み方などは [posix.md](posix.md) を参照。

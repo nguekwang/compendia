@@ -1,7 +1,7 @@
-{#- One blog post, /<lang>/blog/<slug>/, in this language.
+{#- One blog post, /<lang>/blog/<folder>/<slug>/, in this language. `back` is the relative path to the list of posts.
    Posts: articles/ (English), articles/<code>/ (others); built by build_blog() in tools/build/build.py. Layout: subpage.html.j2. -#}
 {% extends "subpage.html.j2" %}
-{% block back %}<p class="back"><a href="../">{{ t.blog_back }}</a></p>{% endblock %}
+{% block back %}<p class="back"><a href="{{ back }}">{{ t.blog_back }}</a></p>{% endblock %}
 {% block content %}{% for p in posts %}  <article>
     <h1 class="page-h">{{ p.title }}</h1>
     {% if p.date_text %}<p class="meta">{{ p.date_text }}</p>{% endif %}

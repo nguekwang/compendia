@@ -1,6 +1,6 @@
 # lorca-cortazar-velazquez
 
-> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 2/3: ロルカ (写真・素描)、コルタサル、ベラスケス。索引は [liberal-arts.md](../exp-liberal-arts/)。
+> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 2/3: ロルカ (写真・素描)、コルタサル、ベラスケス。索引は [liberal-arts.md](liberal-arts.md)。
 
 # 公演チラシ: 血の婚礼 Bodas de Sangre (京都府民ホール ALTI)
 

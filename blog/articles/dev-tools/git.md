@@ -20,7 +20,7 @@ DESCRIPTION
 - Bare repository
     - name.git/
 
-`.git` ディレクトリの中身の一覧と解説は [git-dot-git.md](../git/) を参照。
+`.git` ディレクトリの中身の一覧と解説は [git-dot-git.md](git.md) を参照。
 
 
 Unstaged changes (files modified but not added):
@@ -206,10 +206,10 @@ git show <commit-id>
 
 ## Parts
 
-- [git-config.md](../git-config/): `.gitconfig` の書式、場所、主要セクション、値の型、CLI クイックリファレンス
-- [git-dot-git.md](../git/): `.git` ディレクトリを読み解く記事と中身の一覧
-- [git-man.md](../git-man/): git(1) man page(SYNOPSIS, OPTIONS, GIT COMMANDS, GUIDES, 識別子・用語)
-- [git-man-environment.md](../git-man/): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
+- [git-config.md](git-config.md): `.gitconfig` の書式、場所、主要セクション、値の型、CLI クイックリファレンス
+- [git-dot-git.md](git.md): `.git` ディレクトリを読み解く記事と中身の一覧
+- [git-man.md](git-man.md): git(1) man page(SYNOPSIS, OPTIONS, GIT COMMANDS, GUIDES, 識別子・用語)
+- [git-man-environment.md](git-man.md): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
 
 ## Additional notes (from Notion export)
 
@@ -312,7 +312,7 @@ shallow
 しかし実務等で使用していると、ところどころ自分が思ってない挙動をすることがあった。しかし、それらのバグを一つずつ丁寧に検証していくと、全て「`.git`ディレクトリへの理解が足りない」ことに帰着することが分かった。
 以降では、筆者が「もっと早く知っておけばよかった（正しく理解していないといつか痛い目に遭う）」事項を幾つか紹介する。
 
-![筆者の GitHub のコミット数のグラフ](../../../blog-images/git-dot-git/contributions.png)
+![筆者の GitHub のコミット数のグラフ](../../static/blog-images/git-dot-git/contributions.png)
 *筆者の[GitHubアカウント](https://github.com/yunaimatsu)。留年回避に必死だったテスト期間は如実にコミット数が少ないのが分かる*
 
 ## 前提知識

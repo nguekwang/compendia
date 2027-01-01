@@ -1,6 +1,6 @@
 # don-juan-lorca
 
-> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 1/3: イギリスの地図、ドン・ジュアン、コラル劇場、ロルカ (書影・公演チラシ)。索引は [liberal-arts.md](../exp-liberal-arts/)。
+> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 1/3: イギリスの地図、ドン・ジュアン、コラル劇場、ロルカ (書影・公演チラシ)。索引は [liberal-arts.md](liberal-arts.md)。
 
 # イギリスと海外領土の地図
 

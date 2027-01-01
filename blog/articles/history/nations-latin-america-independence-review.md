@@ -1,6 +1,6 @@
 # nations-latin-america-independence-review
 
-> `nations.md` の分割: ラテンアメリカ: 独立運動、復習用 1-2。索引は [nations.md](../nations/)。
+> `nations.md` の分割: ラテンアメリカ: 独立運動、復習用 1-2。
 
 # Latin America
 
@@ -587,7 +587,7 @@ Cf. マックス・ウェーバー『プロテスタンティズムの精神と�
 
 ## nations-latin-america-colonial-rule
 
-> `nations.md` の分割: ラテンアメリカ: 復習用 3、植民地支配の内実、経済地域と都市化。索引は [nations.md](../nations/)。
+> `nations.md` の分割: ラテンアメリカ: 復習用 3、植民地支配の内実、経済地域と都市化。
 
 # 復習用 3
 
@@ -1263,7 +1263,7 @@ Murió Eduardo Galeano ウルグアイを代表する作家の死: インター�
 
 ## nations-latin-america-economy-violence
 
-> `nations.md` の分割: ラテンアメリカ: 経済、経済成長の歪み、復習用 8-9、内戦・移民・暴力。索引は [nations.md](../nations/)。
+> `nations.md` の分割: ラテンアメリカ: 経済、経済成長の歪み、復習用 8-9、内戦・移民・暴力。
 
 # 経済
 

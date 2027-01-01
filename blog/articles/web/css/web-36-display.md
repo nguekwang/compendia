@@ -1103,7 +1103,7 @@ Webサイトを開発していると、親要素の中に小要素を並べる�
 ### 2.5 画面内にある時はスクロールできる`sticky`
 画面の端っこを基準に固定するのは`fixed`と同じです。しかし、`sticky`は`fixed`と異なり、通常フロー残ります。そのため、通常フローが画面上にある時は普通にスクロールできます。
 下のような広告を見たことはありますか...？海外のデスクトップアプリのサイトでよくあります。
-![スクロールしても画面の上に残る sticky の帯](../../../blog-images/31-position/sticky.gif)
+![スクロールしても画面の上に残る sticky の帯](../../../static/blog-images/31-position/sticky.gif)
 
 ## 3 `top`,　`right`,　`bottom`,　`left`で位置を指定する
 `top`,　`right`,　`bottom`,　`left`とその数値を記述することで、「**どの方向に**、**どれだけ**移動するか」を設定できます。
@@ -1120,4 +1120,4 @@ Webサイトを開発していると、親要素の中に小要素を並べる�
 なぜこのように動くかは後で話します。とにかく、`top`や`left`というプロパティによって`<div class="box">this is box!</div>`というhtml要素が動いた、ということだけ理解してもらえたらokです！
 
 **結果**
-![結果の画面 This is box!](../../../blog-images/31-position/relative-result.png)
+![結果の画面 This is box!](../../../static/blog-images/31-position/relative-result.png)

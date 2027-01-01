@@ -1,0 +1,21 @@
+{#- The old address of a post that moved (data/moved.yaml): sends the reader to the post's page at once,
+    with a link for browsers that do not follow the refresh. Search engines follow the canonical link. -#}
+<!doctype html>
+<html lang="{{ code }}">
+<head>
+<meta charset="utf-8">
+{% with policy = "measured" %}{% include "security.html.j2" %}{% endwith %}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ to }}">
+<link rel="canonical" href="{{ canonical }}">
+{% include "icons.html.j2" %}
+<link rel="stylesheet" href="{{ up }}style.css">
+</head>
+<body>
+<main>
+  <p><a href="{{ to }}">{{ title }}</a></p>
+</main>
+</body>
+</html>

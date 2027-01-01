@@ -1,6 +1,6 @@
 # nations-regions-and-countries
 
-> `nations.md` の分割: 地域別の索引、各国 (I-Z)、中央アジア、トルコ系民族、スウェーデン、中国アプリ、イタリア経済、国歌。索引は [nations.md](../nations/)。
+> `nations.md` の分割: 地域別の索引、各国 (I-Z)、中央アジア、トルコ系民族、スウェーデン、中国アプリ、イタリア経済、国歌。
 
 # Ancient Latin America
 
@@ -361,15 +361,15 @@
 
 # Germany
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Germany」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Germany」を参照。
 
 # Hungary
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Hungary」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Hungary」を参照。
 
 # Italy
 
-詳細は [nations-spain-19c-italy-israel.md](../nations-spain-habsburg/) の「Italy」を参照。
+詳細は [nations-spain-19c-italy-israel.md](nations-spain-habsburg.md) の「Italy」を参照。
 
 # Netherlanden
 
@@ -462,7 +462,7 @@
 
 # Ottoman Empire
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Ottoman Empire」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Ottoman Empire」を参照。
 
 # Panama
 
@@ -644,11 +644,11 @@ Episode　トルコの建国は５５２年
 
 # Armenia
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Armenia」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Armenia」を参照。
 
 # China
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「China」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「China」を参照。
 
 # china-app
 
@@ -686,7 +686,7 @@ layout: '@layout/Layout.astro'
 
 # Israel
 
-詳細は [nations-spain-19c-italy-israel.md](../nations-spain-habsburg/) の「Israel」を参照。
+詳細は [nations-spain-19c-italy-israel.md](nations-spain-habsburg.md) の「Israel」を参照。
 
 # Japan
 
@@ -727,7 +727,7 @@ layout: '@layout/Layout.astro'
 
 # Aluhallintovirasto
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Aluhallintovirasto」を参照。次の 1 行はこちらの写しにだけあった。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Aluhallintovirasto」を参照。次の 1 行はこちらの写しにだけあった。
 
 OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時代 イスラム支配とレコンキスタの時代 近代スペインの確立
 

@@ -98,7 +98,7 @@ Function context
 
 ## stx-scope の補足
 
-[stx-scope](../stx-scope/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。
+[stx-scope](stx-scope.md) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。
 
 ## スコープとは
 

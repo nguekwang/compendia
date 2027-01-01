@@ -77,7 +77,7 @@
 
 ### Nordic
 
-[Swedish](../germanic-languages/)
+[Swedish](germanic-languages.md)
 
 ### Western Germanic
 
@@ -888,7 +888,7 @@ dūst(amigo)
 
 ## Tajik
 
-[Tajik](../indo-european-languages/)
+[Tajik](indo-european-languages.md)
 
 ### Tajik
 

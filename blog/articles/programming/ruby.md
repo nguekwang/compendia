@@ -645,15 +645,15 @@ histogram['key1'] = histogram['key1'] + 1
 ---
 ## 3. Rubyの制御構文
 
-詳細は [ctl.md](../ruby/) を参照。
+詳細は [ctl.md](ruby.md) を参照。
 
 ## 4. 正規表現
 
-詳細は [stx-n-regex.md](../ruby/) を参照。
+詳細は [stx-n-regex.md](ruby.md) を参照。
 
 ## 5. ブロックと、ブロックによってできること2つ
 
-詳細は [ctl-block.md](../ruby/) を参照。
+詳細は [ctl-block.md](ruby.md) を参照。
 
 ## 6. ターミナルにおける入力/出力
 

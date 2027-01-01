@@ -1,6 +1,6 @@
 # overview-liberal-arts-modern-literature
 
-> `overview.md` の分割: [EXP]Liberal Arts: 文学史 / スペイン文学史 / 現代文学。索引は [overview.md](../anth-overview/)。
+> `overview.md` の分割: [EXP]Liberal Arts: 文学史 / スペイン文学史 / 現代文学。索引は [overview.md](anth-overview.md)。
 
 # [EXP]Liberal Arts: 文学史 / スペイン文学史 / 現代文学
 
@@ -455,7 +455,7 @@
             
             **ブエロ・バリェホの抵抗**
             
-            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+            ![Antonio-Buero-Vallejo](../../static/blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
 
             *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             
@@ -617,11 +617,11 @@
         - Las fotos
             
             
-            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+            ![Antonio-Buero-Vallejo](../../static/blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
 
             *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             
-            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+            ![Antonio-Buero-Vallejo](../../static/blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
 
             *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             

@@ -645,7 +645,7 @@ mv bug.main.dict ~/.local/share/fcitx5/table/
     外モンゴル文字
     
 
-[pinyin-exploration](../languages-of-east-asia/)
+[pinyin-exploration](languages-of-east-asia.md)
 
 
 
@@ -674,7 +674,7 @@ Ký tự Trung Quốc
     - 哈尼族
     - 傈僳族文字
 
-[Indian Script](../writing-systems/)
+[Indian Script](writing-systems.md)
 
 
 
@@ -999,7 +999,7 @@ Hittitesの書式は、ブーストロフェドン。左から右/右から左�
         
         砂漠をオアシスからオアシスへ、市から市へ、移動する中で文字の習慣はなかった。
         
-        [Arabic script](../writing-systems/)
+        [Arabic script](writing-systems.md)
         
         - Arabic script
             

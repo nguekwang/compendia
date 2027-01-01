@@ -679,8 +679,8 @@ Developing an operating system is a challenging task that requires deep knowledg
 
 # arch
 
-Arch Linux のキー割り当て・キーリマップ(setxkbmap, xmodmap, udev/hwdb, i3, GNOME, KDE, Xfce, sxhkd)は [xkb.md](../xkb/) を参照。
+Arch Linux のキー割り当て・キーリマップ(setxkbmap, xmodmap, udev/hwdb, i3, GNOME, KDE, Xfce, sxhkd)は [xkb.md](../linux/xkb.md) を参照。
 
 ## assembly
 
-アセンブリ言語の一覧と分類は [assembly-languages.md](../assembly-language/) に分割した。
+アセンブリ言語の一覧と分類は [assembly-languages.md](../programming/assembly-language.md) に分割した。

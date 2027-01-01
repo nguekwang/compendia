@@ -926,17 +926,17 @@ tips: a.C. (antes cristo)
     
     # 2. ロマニア東西の語彙
     
-    [Latin](../latin-and-romance-languages/)
+    [Latin](latin-and-romance-languages.md)
     
-    [Vulger Latin](../latin-and-romance-languages/)
+    [Vulger Latin](latin-and-romance-languages.md)
     
     `[Germanic and Ibero-rommance](history%20of%20Iberian%20Rommance/germanic-and-ibero-rommance.md)`
     
 - `711~1200`初期イベロロマンス語
     
-    [Arabic and Ibero-rommance](../latin-and-romance-languages/)
+    [Arabic and Ibero-rommance](latin-and-romance-languages.md)
     
-    [Early documents written in Ibero Rommance](../latin-and-romance-languages/)
+    [Early documents written in Ibero Rommance](latin-and-romance-languages.md)
     
 - `1201~1500`Tiếng Tây Ban Nha Trung cổ
 - `1501~1700`근세 스페인어, Tiếng Tây Ban Nha thời kỳ gần đại
@@ -1339,24 +1339,24 @@ tips: a.C. (antes cristo)
 
 - 北-東部
     
-    [History of Catalonian](../latin-and-romance-languages/)
+    [History of Catalonian](latin-and-romance-languages.md)
     
 - 北-中部
     
     東側のナバラ・アラゴン語と西側のアストゥリアス・レオン語が音韻面で共通の保守的な特徴を持ち、中央のカスティリャ語がそれを分断する形で革新的な特徴を持っている。
     
-    [history of Navarro-Aragonese](../latin-and-romance-languages/)
+    [history of Navarro-Aragonese](latin-and-romance-languages.md)
     
-    [history of Castilian](../latin-and-romance-languages/)
+    [history of Castilian](latin-and-romance-languages.md)
     
-    [history of **Asturleonese**](../latin-and-romance-languages/)
+    [history of **Asturleonese**](latin-and-romance-languages.md)
     
 - 北-西部
     
-    [Galician-Portuguese](../latin-and-romance-languages/)
+    [Galician-Portuguese](latin-and-romance-languages.md)
     
 
-[Medieval Spanish](../latin-and-romance-languages/)
+[Medieval Spanish](latin-and-romance-languages.md)
 
 ## Southern part of the peninsula
 
@@ -3547,7 +3547,7 @@ hebrew
 
 [Acuerdo tenso](#acuerdo-tenso)
 
-[20 Relativa](../latin-and-romance-languages/)
+[20 Relativa](latin-and-romance-languages.md)
 
 
 [Pasiva, passive voice -es](#pasiva-passive-voice--es)
@@ -5634,24 +5634,24 @@ Ils disent
 
 valoir, peuvoir, vouloirではx, x, t, …となる
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     
     アクセント
     
 - 【不規則2】語幹の母音が変化するパターン
     
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 
 > 英語で言うところの過去進行
 「〜していた」
 > 
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 > 
 
 ## **接続法：実現性が低いこと・仮定の内容をいう時に使う。**
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 
 - 命令
     - 動詞を用いる命令形
@@ -6279,9 +6279,9 @@ tll,[ʎʎ]
 
 ### Catalonia
 
-[Verbs -ca](../latin-and-romance-languages/)
+[Verbs -ca](latin-and-romance-languages.md)
 
-[Pronuntiation -ca](../latin-and-romance-languages/)
+[Pronuntiation -ca](latin-and-romance-languages.md)
 
 ## verbs-ca
 
@@ -6306,7 +6306,7 @@ tll,[ʎʎ]
     | --- | --- |
     | -es | -eu |
     | -a | -en |
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 - 第二変化動詞(-er/-re)の語尾
     
     
@@ -6314,7 +6314,7 @@ tll,[ʎʎ]
     | --- | --- |
     | -s | -eu |
     | - | -en |
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     
     ---
     
@@ -6490,13 +6490,13 @@ tll,[ʎʎ]
     | - | -en |
     - bullir沸騰する・ゆでる
         
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     - morir存在する
         
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     - sentir決める
         
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     
     ---
     
@@ -6523,19 +6523,19 @@ tll,[ʎʎ]
     - 子音の綴り
         - -gar
             
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
             
         - -gir
             
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
             
         - -çar
             
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
             
         - -jar
             
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
             
         - -bre
             
@@ -6555,7 +6555,7 @@ tll,[ʎʎ]
         > 
     - 語源的に、語幹が実は二重母音ではないから。
         
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
     
     **anar行く**
     
@@ -6563,31 +6563,31 @@ tll,[ʎʎ]
     
     vas, vaeu
     
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 
 - 【不規則1】1単(yo)だけ不規則パターン
     
     > 💡
     >
     > dar以外は-er/-ir動詞。
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 > 
 
 ### 不完了過去(固定アクセント)
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 > 
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 💡
 
 未来形と過去未来形は、語幹の作り方が一緒！
 
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 💡
 
 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
-詳細は [spanish.md](../latin-and-romance-languages/) を参照。
+詳細は [spanish.md](latin-and-romance-languages.md) を参照。
 
 ## historical-phonology
 

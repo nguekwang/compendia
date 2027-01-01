@@ -2,32 +2,32 @@
 
 ## アセンブリ
 
-- [アセンブリ言語概説](../assembly-language/) — アセンブリが用いられる理由と、高水準言語への埋め込み方法
-- [アセンブリ言語一覧](../assembly-language/) — アーキテクチャ間の比較表
+- [アセンブリ言語概説](assembly-language.md) — アセンブリが用いられる理由と、高水準言語への埋め込み方法
+- [アセンブリ言語一覧](assembly-language.md) — アーキテクチャ間の比較表
 - `[Assembler](assembly/assembler.md)` — アセンブラとは何か
 
 ### アーキテクチャ
 
-- [x86](../assembly-language/)
-- [x86-64](../assembly-language/)
-- [ARM](../assembly-language/)
-- [MIPS](../assembly-language/)
-- [PowerPC](../assembly-language/)
-- [SPARC](../assembly-language/)
-- [RISC-V](../assembly-language/)
-- [68k](../assembly-language/)
-- [AVR](../assembly-language/)
-- [PIC](../assembly-language/)
-- [Z80](../assembly-language/)
-- [6502](../assembly-language/)
-- [8051](../assembly-language/)
-- [SH-4](../assembly-language/)
-- [VAX](../assembly-language/)
-- [Alpha](../assembly-language/)
-- [System/360](../assembly-language/)
-- [TMS320](../assembly-language/)
-- [SHARC](../assembly-language/)
-- [SSE/AVX](../assembly-language/)
+- [x86](assembly-language.md)
+- [x86-64](assembly-language.md)
+- [ARM](assembly-language.md)
+- [MIPS](assembly-language.md)
+- [PowerPC](assembly-language.md)
+- [SPARC](assembly-language.md)
+- [RISC-V](assembly-language.md)
+- [68k](assembly-language.md)
+- [AVR](assembly-language.md)
+- [PIC](assembly-language.md)
+- [Z80](assembly-language.md)
+- [6502](assembly-language.md)
+- [8051](assembly-language.md)
+- [SH-4](assembly-language.md)
+- [VAX](assembly-language.md)
+- [Alpha](assembly-language.md)
+- [System/360](assembly-language.md)
+- [TMS320](assembly-language.md)
+- [SHARC](assembly-language.md)
+- [SSE/AVX](assembly-language.md)
 
 ## アセンブリ言語概説
 

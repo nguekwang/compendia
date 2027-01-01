@@ -862,11 +862,11 @@ Git コマンド
 用語
      gitglossary(7) を参照のこと。
 
-「環境変数」以降は [git-man-environment.md](../git-man/) に分割した。
+「環境変数」以降は [git-man-environment.md](git-man.md) に分割した。
 
 ## git(1) マニュアルページ：環境変数およびそれ以降の節
 
-[git-man.md](../git-man/) の続き。
+[git-man.md](git-man.md) の続き。
 
 環境変数
      さまざまな Git コマンドは環境変数を参照し、それに応じて動作を変更する。「真偽値」と記された環境変数は、真偽値をとる設定変数と

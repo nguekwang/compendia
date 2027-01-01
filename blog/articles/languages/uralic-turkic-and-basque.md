@@ -209,7 +209,7 @@ negative: A ez [posession] B
 
 ### Finnic
 
-[Suomi](../uralic-turkic-and-basque/)
+[Suomi](uralic-turkic-and-basque.md)
 
 ### Samoyedic
 

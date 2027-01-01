@@ -1,6 +1,6 @@
 # spain-1874-1975_1
 
-> `nations.md` の分割: スペイン: 第一次王政復古、第二共和政、内戦、フランコ独裁 (1874-)。索引は [nations.md](../nations/)。
+> `nations.md` の分割: スペイン: 第一次王政復古、第二共和政、内戦、フランコ独裁 (1874-)。
 
 # Spain: 1874-
 
@@ -259,7 +259,7 @@
         
         `![IMG_2335.png](../images/img-2335.png)`
         
-        ![Coat of Arms of Spain (1931-1939)](../../../blog-images/nations-spain-1874-1975/coat-of-arms-of-spain-1931-1939.png)
+        ![Coat of Arms of Spain (1931-1939)](../../static/blog-images/nations-spain-1874-1975/coat-of-arms-of-spain-1931-1939.png)
 
         *Coat of Arms of Spain (1931-1939).svg · Heralder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Spain_%281931-1939%29.svg)*
         
@@ -521,7 +521,7 @@
 
 ## spain-1874-1975_2
 
-[nations-spain-1874-1975](../nations-spain-1874-1975/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事は、保守党の表が空のまま、暗黒の2年と人民戦線政府が1行ずつ、フランコ独裁が画像だけ、1975年以降が見出しだけで止まっている。
+[nations-spain-1874-1975](nations-spain-1874-1975.md) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事は、保守党の表が空のまま、暗黒の2年と人民戦線政府が1行ずつ、フランコ独裁が画像だけ、1975年以降が見出しだけで止まっている。
 
 ## 二大政党の交代制 (1876年から)
 
