@@ -10,12 +10,6 @@ Notes on frameworks and meta-frameworks built on JavaScript. This knowledge base
 | `svelte.md` | Svelte |
 | `vue.md` | Vue |
 
----
-
----
-layout: '@layout/Layout.astro'
----
-
 ## Webアプリ開発の用語、本当に分かってる？
 フロントエンド・バックエンド、ランタイム、フレームワーク、テスト。この界隈は専門用語で溢れている。しかし、これらの言葉を厳密に理解して使ってるだろうか。
 ## 理解の鍵はズバリ「スクラッチ開発」にあり
@@ -34,11 +28,6 @@ Web開発最先端を行っていたかつてのアメリカのエンジニア�
 ## バックエンドもJavaScriptで書くという野心
 遂にNext.jsが登場する。フロントエンジニアは、
 
----
-
----
-layout: '@layout/Layout.astro'
----
 # フレームワーク: Svelte、クラウドサービス: Cloudflare
 ```bash:bash
 $ bun create cloudflare@latest . -- --framework=svelte
@@ -113,11 +102,6 @@ To close the dev server, hit Ctrl-C
 Stuck? Visit us at https://svelte.dev/chat
 ```
 
----
-
----
-layout: '@layout/Layout.astro'
----
 # 1 Astro
 ## 1.1 プロジェクトを開始する
 ```shell:Terminal
@@ -199,17 +183,13 @@ ask questions.
 ```
 
 # Flask
-## .1 インストール
-```sh:Terminal
+```sh
 pip3 install flask
 pip3 install jinja2
 ```
-## .2 ディレクトリのセットアップ
-次に、以下のコマンドをターミナルにコピペする。
-```sh:Terminal
+```sh
 mkdir flaskr && mkdir flaskr/templates && touch flaskr/__init__.py flaskr/main.py
 ```
-すると、以下のようなディレクトリ構成ができたはずだ。
 ```
 flaskr
 ├── __init__.py
