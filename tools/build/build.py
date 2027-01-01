@@ -600,13 +600,17 @@ def local_links(html, source, page, code, files):
 
 def load_moved(posts):
     """Return ({old id: post}, errors) from data/moved.yaml ({old id: id}): the old addresses of posts
-    that moved, each written as a page that sends the reader to the post (build_moved())."""
+    that moved, each written as a page that sends the reader to the post (build_moved()).
+
+    An entry whose post is no longer at `id` is skipped with a warning, so moving or renaming a post
+    never stops the build; update its entry to keep the old address working."""
     ids = {p["slug"]: p for p in posts}
     moved, errors = {}, []
     for old, new in (load("moved.yaml") or {}).items():
         old, new = str(old), str(new)
         if new not in ids:
-            errors.append(f"data/moved.yaml {old}: {new} is not a published post")
+            # The post moved again, or is a draft now: the old address is left out, not an error.
+            print(f"warning: data/moved.yaml {old}: {new} is not a published post, left out")
         elif old in ids:
             errors.append(f"data/moved.yaml {old}: a page of the blog has this address")
         else:
