@@ -1,6 +1,6 @@
 # buero-vallejo-garcia-marquez
 
-> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 3/3: ラス・メニーナス、ブエロ・バリェホ、ガルシア=マルケス、ほか。索引は [liberal-arts.md](../exp-liberal-arts/)。
+> `liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 3/3: ラス・メニーナス、ブエロ・バリェホ、ガルシア=マルケス、ほか。索引は [liberal-arts.md](liberal-arts.md)。
 
 # 「ラス・メニーナス」の自画像部分 (絵画、文字なし)
 

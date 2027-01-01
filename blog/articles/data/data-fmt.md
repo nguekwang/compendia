@@ -176,4 +176,4 @@ Typst
 
 ## files
 
-ルートディレクトリ(`bin`, `boot`, `dev`, `etc` ...)と XDG Base Directory(`$XDG_CONFIG_HOME` など)の説明は [top-dir.md](../top-dir/) を参照。
+ルートディレクトリ(`bin`, `boot`, `dev`, `etc` ...)と XDG Base Directory(`$XDG_CONFIG_HOME` など)の説明は [top-dir.md](../linux/top-dir.md) を参照。

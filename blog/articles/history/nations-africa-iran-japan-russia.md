@@ -1,6 +1,6 @@
 # nations-africa-iran-japan-russia
 
-> `nations.md` の分割: アフリカ諸国の国旗、神聖ローマ帝国、イラン、日本の戦後、ソ連の各時代、アフリカ・アメリカ諸国 (A-H)、ドイツ、ハンガリー。索引は [nations.md](../nations/)。
+> `nations.md` の分割: アフリカ諸国の国旗、神聖ローマ帝国、イラン、日本の戦後、ソ連の各時代、アフリカ・アメリカ諸国 (A-H)、ドイツ、ハンガリー。
 
 - Niger-Congo 
 - Bantoid
@@ -1076,20 +1076,20 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
 
 **ShareRewrite**
 
-![Africa satellite orthographic](../../../blog-images/nations-africa-iran-japan-russia/africa-satellite-orthographic.jpg)
+![Africa satellite orthographic](../../static/blog-images/nations-africa-iran-japan-russia/africa-satellite-orthographic.jpg)
 
 *Africa satellite orthographic.jpg · NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_satellite_orthographic.jpg)*
 
 `![Untitled](../images/africa2.png)`
 
-![Africa (orthographic projection)](../../../blog-images/nations-africa-iran-japan-russia/africa-orthographic-projection.png)
+![Africa (orthographic projection)](../../static/blog-images/nations-africa-iran-japan-russia/africa-orthographic-projection.png)
 
 *Africa (orthographic projection).svg · Martin23230 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_%28orthographic_projection%29.svg)*
 
 - Northern Africa
     - Arabic-spoken
         
-        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+        ![Arab League map (equirectangular projection)](../../static/blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
 
         *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         
@@ -1135,7 +1135,7 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
         
         
         
-        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+        ![Arab League map (equirectangular projection)](../../static/blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
 
         *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         

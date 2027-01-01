@@ -14,7 +14,7 @@
 
 - DIrect
     
-    [Direct finance](../direct-finance/)
+    [Direct finance](direct-finance.md)
     
 
 ```mermaid

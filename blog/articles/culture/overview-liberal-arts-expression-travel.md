@@ -1,6 +1,6 @@
 # overview-liberal-arts-expression-travel
 
-> `overview.md` の分割: [EXP]Liberal Arts: 「表現」のデータベース、文学、Airport、旅行、リベラリズム。索引は [overview.md](../anth-overview/)。
+> `overview.md` の分割: [EXP]Liberal Arts: 「表現」のデータベース、文学、Airport、旅行、リベラリズム。索引は [overview.md](anth-overview.md)。
 
 # [EXP]Liberal Arts: 「表現」のデータベース、Airport、旅行
 

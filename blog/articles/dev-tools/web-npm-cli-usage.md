@@ -1230,7 +1230,7 @@ npm環境を確認する
     - [npm whoami](https://docs.npmjs.com/cli/v10/commands/npm-whoami)
 - [npx](https://docs.npmjs.com/cli/v10/commands/npx)
 
-`npm -l`の出力（全コマンドの使い方）は[web-npm-cli-usage.md](../web-npm-cli-usage/)、`npm help config` / `npm help 7 config` / `npm --help`の出力は[npm-help-config.md](../web-npm-cli-usage/)を参照。
+`npm -l`の出力（全コマンドの使い方）は[web-npm-cli-usage.md](web-npm-cli-usage.md)、`npm help config` / `npm help 7 config` / `npm --help`の出力は[npm-help-config.md](web-npm-cli-usage.md)を参照。
 
 パッケージ管理のためのコマンド
 1. 初期化

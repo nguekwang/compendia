@@ -478,7 +478,7 @@ prs.save('test.pptx')
 
 ### Home > Font
 
-詳細は [pptx-python-py.md](../python/) を参照。
+詳細は [pptx-python-py.md](python.md) を参照。
 
 ## 参考文献
 https://python-pptx.readthedocs.io/en/latest/user/quickstart.html

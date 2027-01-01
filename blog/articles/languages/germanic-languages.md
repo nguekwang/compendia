@@ -248,7 +248,7 @@ image.jpg
 
 ## English
 
-[Vocabulary and Sentences](../germanic-languages/)
+[Vocabulary and Sentences](germanic-languages.md)
 
 `![Untitled](../../../../../../images/untitled.png)`
 
@@ -731,7 +731,7 @@ drudgery
         
         
 
-[Manifest der Kommunistischen Partei](../germanic-languages/)
+[Manifest der Kommunistischen Partei](germanic-languages.md)
 
 
 `[German songs deutsche Lieder](german-songs-deutsche-lieder.md)`

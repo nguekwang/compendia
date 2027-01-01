@@ -3,12 +3,16 @@
 
   data/site.yaml               settings, names, language order
   data/i18n/<code>.yaml        labels of the blog pages in one language
+  data/moved.yaml              old addresses of posts that moved, each with the post it is now
   articles/[<folder>/...]<slug>.md
                                English Markdown posts; the first `# ` heading is the title.
   articles/<code>/[<folder>/...]<slug>.md
                                posts in another language. A file with `translated_from: en` is the
-                               machine translation of articles/[<folder>/...]<slug>.md. Folders only sort the
-                               files: they are not part of a post's address.
+                               machine translation of articles/[<folder>/...]<slug>.md.
+A post's address follows its file: articles/<folder>/<slug>.md is /<lang>/blog/<folder>/<slug>/, so two
+posts may have the same file name in different folders. In a post, a relative link to another post's .md
+file or to a file in static/ is written from the post's own file, as on GitHub; the build turns it into
+the link between the two pages (local_links()).
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -26,16 +30,19 @@ Links that leave the blog open in a new tab: write() adds the attributes, never 
 import datetime
 import json
 import os
+import posixpath
 import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
+from html import unescape
 
 import yaml
 from babel import Locale
 from babel.dates import format_skeleton
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
-from markupsafe import Markup
+from markupsafe import Markup, escape
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 
@@ -63,6 +70,10 @@ BLOG = os.path.join(ROOT, "articles")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 # Notes for people and AI assistants that may sit next to the posts; they are not posts.
 NOT_POSTS = {"AGENTS.md", "CLAUDE.md", "README.md"}
+STATIC = os.path.join(ROOT, "static")
+# href and src attributes in the HTML of a post (markdown_html always writes them with double quotes).
+LINK_ATTR = re.compile(r'\b(href|src)="([^"]*)"')
+SCHEME = re.compile(r"[a-z][a-z0-9+.-]*:", re.IGNORECASE)
 # The first level-1 heading of a post is its title (split_title()).
 TITLE = re.compile(r" {0,3}#[ \t]+(.*?\S)(?:[ \t]+#+)?[ \t]*$")
 FENCE = re.compile(r"\s*(`{3,}|~{3,})")
@@ -224,9 +235,18 @@ def posts_dir(code):
     return BLOG if code == REFERENCE else os.path.join(BLOG, code)
 
 
+def post_id(folder, slug):
+    """A post's path under /<lang>/blog/: <folder>/<slug>, or <slug> for a post with no folder."""
+    return slug if folder == "." else f"{folder}/{slug}"
+
+
 def post_path(code, folder, slug):
-    """<folder>/<slug>.md in posts_dir(); folder may be nested, or "." for none."""
-    return os.path.normpath(os.path.join(posts_dir(code), folder, slug + ".md"))
+    """<folder>/<slug>.md in posts_dir(); folder may be nested, or "." for none.
+
+    slug may also be a post_id(): only its last part is the file name.
+    """
+    name = slug.rsplit("/", 1)[-1]
+    return os.path.normpath(os.path.join(posts_dir(code), folder, name + ".md"))
 
 
 def where_post(code, folder, slug):
@@ -267,16 +287,17 @@ def read_blog(codes):
     """Return (sources, translations, errors) from every post file (post_path()).
 
     A file without `translated_from` is a post's source, written in the language of its posts_dir():
-    sources is {slug: (code, folder, title, body, front matter)}. A file with it is the machine
-    translation of the source with the same path: translations is {slug: {code: (folder, title, body, front matter)}}.
-    A slug has one source, so a post's address never depends on the language or the folder.
+    sources is {id: (code, folder, title, body, front matter)}, id being post_id(). A file with it is
+    the machine translation of the source with the same path: translations is
+    {id: {code: (folder, title, body, front matter)}}.
+    An id has one source, so a post's address never depends on the language.
     """
     sources, translations, errors = {}, {}, []
     for code in sorted(codes):
         files, file_errors = post_files(code, codes)
         errors += file_errors
         for folder, name in files:
-            slug = os.path.splitext(name)[0]
+            slug = post_id(folder, os.path.splitext(name)[0])
             meta, title, body = read_post(post_path(code, folder, slug))
             if TRANSLATED_FROM in meta:
                 if code in translations.get(slug, {}):
@@ -289,8 +310,8 @@ def read_blog(codes):
             elif slug in sources:
                 have = sources[slug]
                 errors.append(
-                    f"{where_post(code, folder, slug)}: {where_post(have[0], have[1], slug)} is"
-                    " already the source of this post (a translation has translated_from)"
+                    f"{where_post(code, folder, slug)}: {where_post(have[0], have[1], slug)} has the"
+                    f" same address, /{BLOG_SLUG}/{slug}/ (a translation has translated_from)"
                 )
             else:
                 sources[slug] = (code, folder, title, body, meta)
@@ -345,6 +366,7 @@ def load_posts(codes):
             "slug": slug,
             "date": first_commit_date(where),
             "langs": {},
+            "files": {code: post_path(code, folder, slug)},
         }
         lang, lang_errors = post_lang(where, title, body)
         errors += lang_errors
@@ -369,6 +391,7 @@ def load_posts(codes):
             lang, lang_errors = post_lang(t_where, t_title, t_body)
             errors += lang_errors
             post["langs"][target] = lang
+            post["files"][target] = post_path(target, t_folder, slug)
         posts.append(post)
     shown = {p["slug"]: p["langs"] for p in posts}
     for slug, have in translations.items():
@@ -420,7 +443,8 @@ def main():
         if os.path.exists(os.path.join(DATA, "i18n", code + ".yaml"))
     }
     posts, post_errors = load_posts(site["languages"])
-    errors = check(site, texts) + post_errors
+    moved, moved_errors = load_moved(posts)
+    errors = check(site, texts) + post_errors + moved_errors
     if errors:
         print(f"{len(errors)} problem(s):", file=sys.stderr)
         for e in errors:
@@ -456,6 +480,7 @@ def main():
     # The WebSite in the JSON-LD is one entity shared by every language, so it has one name.
     website_name = site_title(site, texts, REFERENCE)
     paths = build_blog(env, site, texts, langs, posts, website_name, date, updated_url)
+    build_moved(env, site, moved, posts)
     write(
         "index.html",
         env.get_template("root.html.j2").render(
@@ -487,6 +512,7 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
         )
         for p in posts
     ]
+    files = {f: p for p in posts for f in p["files"].values()}
     for path, template, post, codes in pages:
         depth = path.count("/") + 1
         page_langs = [o for o in langs if o["code"] in codes]
@@ -501,6 +527,12 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                 for p in ([post] if post else posts)
                 if code in p["langs"]
             ]
+            if post:
+                shown[0]["body"] = Markup(
+                    local_links(
+                        shown[0]["body"], post["files"][code], f"{code}/{path}/", code, files
+                    )
+                )
             name = shown[0]["title"] if post else t["blog_h"]
             site_name = site_title(site, texts, code)
             title = f"{name} – {site_name}" if post else site_name
@@ -514,6 +546,7 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                     posts=shown,
                     path=path,
                     up="../" * (depth + 1),
+                    back="../" * path.count("/"),
                     home=f"{site['profile_url']}/{code}/",
                     description=name,
                     title=title,
@@ -527,6 +560,76 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                 ),
             )
     return {path: codes for path, _, _, codes in pages}
+
+
+def page_url(post, code):
+    """Path of a post's page under the site root, in `code` when the post has it, else in its first language."""
+    lang = code if code in post["langs"] else next(iter(post["langs"]))
+    return f"{lang}/{BLOG_SLUG}/{post['slug']}/"
+
+
+def local_links(html, source, page, code, files):
+    """Turn the relative links of a post into links between pages.
+
+    source is the post's file, page its path under the site root (en/blog/<id>/), files
+    {post file: post}. A link written from source to another post's .md file becomes the link to
+    that post's page in `code`; a link to a file in static/ becomes the link to that file on the
+    site. Any other link is left as written (check_links.py reports the ones that break).
+    """
+
+    def fix(m):
+        attr, url = m.group(1), unescape(m.group(2))
+        if not url or url.startswith(("#", "/", "?")) or SCHEME.match(url):
+            return m.group(0)
+        cut = min((i for i in (url.find("#"), url.find("?")) if i >= 0), default=len(url))
+        rel, rest = urllib.parse.unquote(url[:cut]), url[cut:]
+        target = os.path.normpath(os.path.join(os.path.dirname(source), rel))
+        if target in files:
+            new = page_url(files[target], code)
+        elif os.path.commonpath([target, STATIC]) == STATIC and os.path.isfile(target):
+            new = os.path.relpath(target, STATIC).replace(os.sep, "/")
+        else:
+            return m.group(0)
+        link = posixpath.relpath(new, page)
+        if new.endswith("/"):
+            link += "/"
+        return f'{attr}="{escape(urllib.parse.quote(link) + rest)}"'
+
+    return LINK_ATTR.sub(fix, str(html))
+
+
+def load_moved(posts):
+    """Return ({old id: post}, errors) from data/moved.yaml ({old id: id}): the old addresses of posts
+    that moved, each written as a page that sends the reader to the post (build_moved())."""
+    ids = {p["slug"]: p for p in posts}
+    moved, errors = {}, []
+    for old, new in (load("moved.yaml") or {}).items():
+        old, new = str(old), str(new)
+        if new not in ids:
+            errors.append(f"data/moved.yaml {old}: {new} is not a published post")
+        elif old in ids:
+            errors.append(f"data/moved.yaml {old}: a page of the blog has this address")
+        else:
+            moved[old] = ids[new]
+    return moved, errors
+
+
+def build_moved(env, site, moved, posts):
+    """Write /<lang>/blog/<old id>/ for each moved post, in each language it has, sending the reader on."""
+    for old, post in moved.items():
+        for code in post["langs"]:
+            page = f"{code}/{BLOG_SLUG}/{old}/"
+            write(
+                os.path.join(*page.split("/"), "index.html"),
+                env.get_template("moved.html.j2").render(
+                    site=site,
+                    code=code,
+                    title=post["langs"][code]["title"],
+                    to=posixpath.relpath(page_url(post, code), page) + "/",
+                    canonical=f"{site['url']}/{page_url(post, code)}",
+                    up="../" * (page.count("/")),
+                ),
+            )
 
 
 def site_title(site, texts, code):

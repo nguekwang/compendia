@@ -730,42 +730,42 @@ i∈I Bi
 
 - **A and B**
     
-    ![A and B](../../../blog-images/logic/venn-and.png)
+    ![A and B](../../static/blog-images/logic/venn-and.png)
     *Venn0001.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0001.svg)*
     
 - **A or B**
     
-    ![A or B](../../../blog-images/logic/venn-or.png)
+    ![A or B](../../static/blog-images/logic/venn-or.png)
     *Venn0111.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0111.svg)*
     
 - **A xor B**
     
-    ![A xor B](../../../blog-images/logic/venn-xor.png)
+    ![A xor B](../../static/blog-images/logic/venn-xor.png)
     *Venn0110.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0110.svg)*
     
 - **not A**
     
-    ![not A](../../../blog-images/logic/venn-not-a.png)
+    ![not A](../../static/blog-images/logic/venn-not-a.png)
     *Venn1010.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1010.svg)*
     
 - **A nand B**
     
-    ![A nand B](../../../blog-images/logic/venn-nand.png)
+    ![A nand B](../../static/blog-images/logic/venn-nand.png)
     *Venn1110.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1110.svg)*
     
 - **A nor B**
     
-    ![A nor B](../../../blog-images/logic/venn-nor.png)
+    ![A nor B](../../static/blog-images/logic/venn-nor.png)
     *Venn1000.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1000.svg)*
     
 - **A <-> B**
 - **A -> B**
     
-    ![A -> B](../../../blog-images/logic/venn-implies.png)
+    ![A -> B](../../static/blog-images/logic/venn-implies.png)
     *Venn1011.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1011.svg)*
     
 
-![A <-> B](../../../blog-images/logic/venn-iff.png)
+![A <-> B](../../static/blog-images/logic/venn-iff.png)
 *Venn1001.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1001.svg)*
 
 **論理包含**（ろんりほうがん、**含意**（がんい）、**内含**、implication、IMP）は、Aが偽またはBが真のときに真となるbinary operation

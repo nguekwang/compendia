@@ -1,6 +1,6 @@
 # spain-habsburg
 
-> `nations.md` の分割: スペイン: 概論4、ハプスブルク朝 (1516-1700)。索引は [nations.md](../nations/)。
+> `nations.md` の分割: スペイン: 概論4、ハプスブルク朝 (1516-1700)。
 
 # Spain
 
@@ -1534,7 +1534,7 @@ LA GUERRA DE SUCESIÓN
 
 ## spain-bourbon-18c
 
-> `nations.md` の分割: スペイン: ブルボン朝 (1700-1808)。索引は [nations.md](../nations/)。
+> `nations.md` の分割: スペイン: ブルボン朝 (1700-1808)。
 
 # Spain: ブルボン朝 (1700-1808)
 
@@ -2448,7 +2448,7 @@ LA GUERRA DE SUCESIÓN
 
 ## spain-1808-1874
 
-> `nations.md` の分割: スペイン: ボナパルテ朝、ブルボン朝復位、サボイア朝、第一共和政 (1808-1874)。索引は [nations.md](../nations/)。
+> `nations.md` の分割: スペイン: ボナパルテ朝、ブルボン朝復位、サボイア朝、第一共和政 (1808-1874)。
 
 # Spain: 1808-1874
 
@@ -2818,7 +2818,7 @@ LA GUERRA DE SUCESIÓN
     
     `![https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_the_First_Spanish_Republic.svg/1920px-Flag_of_the_First_Spanish_Republic.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_the_First_Spanish_Republic.svg/1920px-Flag_of_the_First_Spanish_Republic.svg.png)`
     
-    ![Coat of Arms of Spain (1868–1870 and 1873–1874)](../../../blog-images/nations-spain-1808-1874/coat-of-arms-of-spain-18681870-and-18731874.png)
+    ![Coat of Arms of Spain (1868–1870 and 1873–1874)](../../static/blog-images/nations-spain-1808-1874/coat-of-arms-of-spain-18681870-and-18731874.png)
 
     *Coat of Arms of Spain (1868–1870 and 1873–1874).svg · Heralder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Spain_%281868%E2%80%931870_and_1873%E2%80%931874%29.svg)*
     
@@ -2892,7 +2892,7 @@ LA GUERRA DE SUCESIÓN
 
 ## spain-19c-italy-israel
 
-> `nations.md` の分割: スペイン 19 世紀、ブルボン朝の復古、インド、イラン、イスラエル、イタリア。索引は [nations.md](../nations/)。
+> `nations.md` の分割: スペイン 19 世紀、ブルボン朝の復古、インド、イラン、イスラエル、イタリア。
 
 # 19c~
 
@@ -3133,7 +3133,7 @@ VS
 
 # Invasion of the Russian Empire
 
-詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Invasion of the Russian Empire」を参照。
+詳細は [nations-africa-iran-japan-russia.md](nations-africa-iran-japan-russia.md) の「Invasion of the Russian Empire」を参照。
 
 # Iran
 

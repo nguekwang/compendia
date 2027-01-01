@@ -266,4 +266,4 @@ JavaScript を学びたいが、JavaScript やプログラミングの経験が�
 
 ---
 
-MDN リファレンスの Expressions and operators と Standard built-in objects の抜粋は [mdn-js-reference.md](../mdn-js-reference/) に分割した。
+MDN リファレンスの Expressions and operators と Standard built-in objects の抜粋は [mdn-js-reference.md](mdn-js-reference.md) に分割した。

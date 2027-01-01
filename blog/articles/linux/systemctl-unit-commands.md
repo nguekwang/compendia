@@ -1,6 +1,6 @@
 # systemctl：ユニットコマンド
 
-systemctl の COMMAND 一覧の 1. Unit Commands(Introspection and Modification)。全体は [systemd.md](../systemctl-unit-commands/) を参照。
+systemctl の COMMAND 一覧の 1. Unit Commands(Introspection and Modification)。全体は [systemd.md](systemctl-unit-commands.md) を参照。
 
 ## 実際の操作方法
 
@@ -584,7 +584,7 @@ systemctl [OPTIONS...](副詞) COMMAND(動詞) [UNIT...](名詞)
 
 ## systemctl：ユニットファイルコマンド
 
-[systemctl-unit-commands.md](../systemctl-unit-commands/) の続き。
+[systemctl-unit-commands.md](systemctl-unit-commands.md) の続き。
 
 2. Unit File Commands
      list-unit-files [PATTERN...]
@@ -920,7 +920,7 @@ systemctl [OPTIONS...](副詞) COMMAND(動詞) [UNIT...](名詞)
 
 ## systemctl：マシン、ジョブ、環境、マネージャー状態の各コマンド
 
-[systemctl-unit-file-commands.md](../systemctl-unit-commands/) の続き。
+[systemctl-unit-file-commands.md](systemctl-unit-commands.md) の続き。
 
 ## 3 Machine Commands
      list-machines [PATTERN...]
@@ -1885,7 +1885,7 @@ systemctl list-units --type=service --state=active
 
 ## systemctl：終了ステータス、環境変数、関連項目
 
-[systemctl-options.md](../systemctl-unit-commands/) の続き。
+[systemctl-options.md](systemctl-unit-commands.md) の続き。
 
 EXIT STATUS
      On success, 0 is returned, a non-zero failure code otherwise.
@@ -2181,11 +2181,11 @@ PID 1 — the init system started by the kernel after initramfs hands off to the
 
 `systemctl [OPTIONS...] COMMAND [UNIT...]` の詳細は次のファイルに分割した。
 
-- [systemctl-unit-commands.md](../systemctl-unit-commands/): 基本の構文、1. Unit Commands(list-units, status, show, start, stop ... whoami)
-- [systemctl-unit-file-commands.md](../systemctl-unit-commands/): 2. Unit File Commands(list-unit-files, enable, disable, mask, link ...)
-- [systemctl-manager-commands.md](../systemctl-unit-commands/): 3. Machine / 4. Job / 5. Environment / 6. Manager State Commands、対象の確認
-- [systemctl-options.md](../systemctl-unit-commands/): オプション、common queries、`--state` / `--type` values と OPTIONS 一覧
-- [systemctl-exit-status-environment.md](../systemctl-unit-commands/): EXIT STATUS、ENVIRONMENT、See also、NOTES
+- [systemctl-unit-commands.md](systemctl-unit-commands.md): 基本の構文、1. Unit Commands(list-units, status, show, start, stop ... whoami)
+- [systemctl-unit-file-commands.md](systemctl-unit-commands.md): 2. Unit File Commands(list-unit-files, enable, disable, mask, link ...)
+- [systemctl-manager-commands.md](systemctl-unit-commands.md): 3. Machine / 4. Job / 5. Environment / 6. Manager State Commands、対象の確認
+- [systemctl-options.md](systemctl-unit-commands.md): オプション、common queries、`--state` / `--type` values と OPTIONS 一覧
+- [systemctl-exit-status-environment.md](systemctl-unit-commands.md): EXIT STATUS、ENVIRONMENT、See also、NOTES
 
 
 # systemctl

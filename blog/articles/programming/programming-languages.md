@@ -2876,10 +2876,10 @@ CILは、命令セット、データ型、変数、制御構造、オブジェ�
 
 The language-specific pages that used to be copied into this file live in the language directories:
 
-- Go: [basic-code.md](../go/), [server.md](../go/), [go-dev-docs.md](../go/)
-- Java: [java.md](../programming-languages/)
-- Python: `[main.md](../../python/main.md)`, [django.md](../python/), [misc-syntax.md](../python/), [virtualenv.md](../python/), [numpy-python.md](../python/)
-- Ruby: [main.md](../ruby/), [overview.md](../ruby/), [ctl.md](../ruby/), [ctl-block.md](../ruby/), [ctl-thread.md](../ruby/), [stx-oop.md](../ruby/)
+- Go: [basic-code.md](go.md), [server.md](go.md), [go-dev-docs.md](go.md)
+- Java: [java.md](programming-languages.md)
+- Python: `[main.md](../../python/main.md)`, [django.md](python.md), [misc-syntax.md](python.md), [virtualenv.md](python.md), [numpy-python.md](python.md)
+- Ruby: [main.md](ruby.md), [overview.md](ruby.md), [ctl.md](ruby.md), [ctl-block.md](ruby.md), [ctl-thread.md](ruby.md), [stx-oop.md](ruby.md)
 
 ## java
 

@@ -32,7 +32,7 @@ Here are the transcriptions of the three images:
 
 ## Synchronous and Asynchronous processing の補足
 
-[Synchronous and Asynchronous processing](../sync-async/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事の見出しは Synchrouns と Asynchrouns と書いてあるが、正しい綴りは Synchronous と Asynchronous である。
+[Synchronous and Asynchronous processing](sync-async.md) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事の見出しは Synchrouns と Asynchrouns と書いてあるが、正しい綴りは Synchronous と Asynchronous である。
 
 ## 同期処理 (Synchronous)
 
