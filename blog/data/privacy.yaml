@@ -62,6 +62,10 @@ strings:
   - 3-8-2
   - 3-83-83
   - 300-1199
+  # Year ranges in language names (Lang Log name tables), not postal codes.
+  - 200-1200
+  - 450-1100
+  - 750-1050
   # File permissions written digit by digit (775) in the Linux notes.
   - 7-7-5
   # Memory addresses (番地) in programming notes.
